@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: LV100-VOID EMPEROR (Final Boss)
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: "VOID EMPEROR (Final Boss)"
+  enemyImage: {fileID: -1783808350427418317, guid: 4deeddd4664f24e74a2b8d9974d0a53c, type: 3}
+  isBoss: 1
+  level: 100
+  hp: 22000
+  atk: 550
+  armor: 18
+  armorPenetration: 12
+  speed: 3.2
+  critChance: 0.18
+  critDamage: 2.1
+  doubleAttackRate: 0.11
+  dodgeRate: 0.08
+  accuracy: 0.995
+  effectResistance: 0.35
+  onHitEffect: 5
+  effectChance: 0.32
+  effectDuration: 4
+  exclusiveSkill:
+    skillId: BOSS_VOID_EMPEROR_FINAL_BOSS_SOUL_SKILL
+    skillName: Void Edict
+    description: Soul skill from VOID EMPEROR (Final Boss). Balanced around steady automatic combat triggers.
+    rarity: 4
+    icon: {fileID: 21300000, guid: e93e1a7908238456c88b3edf4b32456e, type: 3}
+    effectType: 3
+    statusEffect: 5
+    triggerChance: 0.052
+    cooldown: 16.5
+    castDuration: 1.24
+    powerMultiplier: 1.426
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 3.19
+    statusMagnitude: 0
+  bossId: VOID_EMPEROR
+  bossArchetype: 7
+  bossTheme: THE VOID final boss
+  bossPassiveName: Emperor of the Empty Throne
+  bossPassiveDescription: Phase shifts at low HP, healing slightly and gaining speed as the void collapses around the player.
+  bossSkills:
+  - skillName: Void Barrage
+    description: Three rapid void strikes.
+    cooldown: 8
+    triggerChance: 0.9
+  - skillName: Event Horizon
+    description: Blinds the player and adds lingering void damage.
+    cooldown: 11
+    triggerChance: 0.8
+  - skillName: Imperial Collapse
+    description: A crushing final-boss hit that causes bleeding.
+    cooldown: 14
+    triggerChance: 0.65
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: THE VOID has fallen.
+  echoName: Echo of the VOID EMPEROR
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.3
+  expReward: 360
+  minGoldReward: 0
+  maxGoldReward: 0
+  lootTable: []
+  soul:
+    soulDisplayName: "VOID EMPEROR Soul"
+    soulDescription: A final boss soul carrying the last pressure of THE VOID.
+    soulImage: {fileID: 0}
+    soulRarity: 3
+    unlockChanceOverride: 0.12
+    hpBonus: 120
+    attackBonus: 35
+    armorBonus: 1.2
+    armorPenetrationBonus: 0.9
+    speedBonus: 0.1
+    effectResistanceBonus: 0.12
+    weaponEffect: 1
+    effectChance: 0.16
+    effectMagnitude: 2.4

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: Endless - King Ribbit (Boss)
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: King Ribbit (Boss)
+  enemyImage: {fileID: -7371509505491802261, guid: 4eeae861211d841d0be37c50931c4b3e, type: 3}
+  isBoss: 1
+  level: 1
+  hp: 13.74
+  atk: 1.27
+  armor: 0.26
+  armorPenetration: 0.15
+  speed: 1.06
+  critChance: 0.026
+  critDamage: 1.28
+  doubleAttackRate: 0.0163
+  dodgeRate: 0.0138
+  accuracy: 0.88
+  effectResistance: 0.0484
+  onHitEffect: 3
+  effectChance: 0.08
+  effectDuration: 1.65
+  exclusiveSkill:
+    skillId: BOSS_KING_RIBBIT_BOSS_SOUL_SKILL
+    skillName: Royal Venom
+    description: Soul skill from King Ribbit (Boss). Balanced around steady automatic combat triggers.
+    rarity: 2
+    icon: {fileID: 21300000, guid: d38fe3004b06c4eae916f8d99a7a5b6f, type: 3}
+    effectType: 3
+    statusEffect: 3
+    triggerChance: 0.0216
+    cooldown: 15.08
+    castDuration: 0.91
+    powerMultiplier: 0.618
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 1.5
+    statusMagnitude: 1.449
+  bossId: KING_RIBBIT
+  bossArchetype: 3
+  bossTheme: Spreadsheet story boss
+  bossPassiveName: King Ribbit Spark
+  bossPassiveDescription: A signature boss rhythm tuned from the spreadsheet progression.
+  bossSkills:
+  - skillName: Sticky Puddle Stage
+    description: Covers the arena in slowing muck.
+    cooldown: 13.5
+    triggerChance: 0.035
+  - skillName: Poison Pop
+    description: Applies a lingering poison.
+    cooldown: 11
+    triggerChance: 0.035
+  - skillName: Cocoon Snuggle
+    description: Can briefly stun the player.
+    cooldown: 13
+    triggerChance: 0.035
+  firstClearGoldBonus: 684
+  firstClearRewardItems:
+  - {fileID: 11400000, guid: 4e09b3131586d85b5b3dc8c26b8031b2, type: 2}
+  - {fileID: 11400000, guid: a14165c32b7e66e00540e599feda81df, type: 2}
+  - {fileID: 11400000, guid: 1a6029d3c836025e9d87907391222941, type: 2}
+  firstClearUnlockText: First clear reward unlocked.
+  echoName: Echo of King Ribbit
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 0
+  minGoldReward: 11
+  maxGoldReward: 27
+  lootTable:
+  - item: {fileID: 11400000, guid: 4e09b3131586d85b5b3dc8c26b8031b2, type: 2}
+    dropChance: 0.04
+  - item: {fileID: 11400000, guid: a14165c32b7e66e00540e599feda81df, type: 2}
+    dropChance: 0.08
+  - item: {fileID: 11400000, guid: 1a6029d3c836025e9d87907391222941, type: 2}
+    dropChance: 0.04
+  soul:
+    soulDisplayName: King Ribbit (Boss) Soul
+    soulDescription: A small soul from King Ribbit (Boss), granting stats inspired
+      by this foe.
+    soulImage: {fileID: 0}
+    soulRarity: 2
+    unlockChanceOverride: 0.12
+    hpBonus: 7.247
+    attackBonus: 1.543
+    armorBonus: 0.15
+    armorPenetrationBonus: 0.084
+    speedBonus: 0.088
+    effectResistanceBonus: 0.048
+    weaponEffect: 7
+    effectChance: 0.168
+    effectMagnitude: 3.44

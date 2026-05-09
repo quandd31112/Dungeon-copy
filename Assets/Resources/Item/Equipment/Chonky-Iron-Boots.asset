@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 867df0b3b4f394f0d87c94f6cb28c02b, type: 3}
+  m_Name: Chonky Iron Boots
+  m_EditorClassIdentifier: Assembly-CSharp::ItemConfig
+  itemName: Chonky Iron Boots
+  itemIcon: {fileID: 7778805352326886591, guid: c23fbd3f5990b44d3a22c3273d767122, type: 3}
+  slot: 4
+  category: 0
+  rarity: 1
+  setId: SET_CHONKY_IRON
+  setDisplayName: Chonky Iron Set
+  setPieceCount: 4
+  setBonusDescription: 2pc +HP; 4pc +Armor and effect resistance.
+  setBonusRequiredPieces: 2
+  setBonusHp: 3.5
+  setBonusAttack: 0
+  setBonusArmor: 0.45
+  setBonusArmorPenetration: 0
+  setBonusSpeed: 0
+  setBonusEffectResistance: 0.02
+  hpBonus: 7.27
+  attackBonus: 0
+  armorBonus: 0.24
+  armorPenetrationBonus: 0
+  speedBonus: 0.07
+  effectResistanceBonus: 0.02
+  weaponEffect: 0
+  effectChance: 0
+  effectMagnitude: 0
+  buyPrice: 260
+  sellPrice: 130
+  effectType: 0
+  effectAmount: 0
+  effectDuration: 0

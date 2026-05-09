@@ -1,0 +1,1469 @@
+fileFormatVersion: 2
+guid: 43703cc59d2f3462a84aed04898649ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1606162749999537868
+    second: iconachie_0
+  - first:
+      213: -3443422479176144522
+    second: iconachie_1
+  - first:
+      213: -8724197153934246838
+    second: iconachie_2
+  - first:
+      213: 73064872862656750
+    second: iconachie_3
+  - first:
+      213: -6929484684489758015
+    second: iconachie_4
+  - first:
+      213: -7750626615530718502
+    second: iconachie_5
+  - first:
+      213: 3484080632212971846
+    second: iconachie_6
+  - first:
+      213: 4559522315314177469
+    second: iconachie_7
+  - first:
+      213: 8108048330385926261
+    second: iconachie_8
+  - first:
+      213: 5515320448786203283
+    second: iconachie_9
+  - first:
+      213: -4258663554687240376
+    second: iconachie_10
+  - first:
+      213: 2676418919177602255
+    second: iconachie_11
+  - first:
+      213: 8776069183310933813
+    second: iconachie_12
+  - first:
+      213: -2944732255950078223
+    second: iconachie_13
+  - first:
+      213: -4538505960175778353
+    second: iconachie_14
+  - first:
+      213: -5345493292610327569
+    second: iconachie_15
+  - first:
+      213: 6114967230923552343
+    second: iconachie_16
+  - first:
+      213: 4501475880851537437
+    second: iconachie_17
+  - first:
+      213: 891126212154457590
+    second: iconachie_18
+  - first:
+      213: 5700871103211621304
+    second: iconachie_19
+  - first:
+      213: -2561412701082252612
+    second: iconachie_20
+  - first:
+      213: -6804670306613190145
+    second: iconachie_21
+  - first:
+      213: 3793283067382558935
+    second: iconachie_22
+  - first:
+      213: 3472202846978013676
+    second: iconachie_23
+  - first:
+      213: 4804280798970753807
+    second: iconachie_24
+  - first:
+      213: -83297530948349364
+    second: iconachie_25
+  - first:
+      213: 418227037532011031
+    second: iconachie_26
+  - first:
+      213: -7636242594138151360
+    second: iconachie_27
+  - first:
+      213: 2576247678168231946
+    second: iconachie_28
+  - first:
+      213: 1901633306998859890
+    second: iconachie_29
+  - first:
+      213: 5067048700460938357
+    second: iconachie_30
+  - first:
+      213: 469404533710391218
+    second: iconachie_31
+  - first:
+      213: 6186397433076475340
+    second: iconachie_32
+  - first:
+      213: -7292463769957719686
+    second: iconachie_33
+  - first:
+      213: 6995993066765744189
+    second: iconachie_34
+  - first:
+      213: 8236420882049577039
+    second: iconachie_35
+  - first:
+      213: 6974225761909620334
+    second: iconachie_36
+  - first:
+      213: -8539564724350375024
+    second: iconachie_37
+  - first:
+      213: 801346748447963207
+    second: iconachie_38
+  - first:
+      213: 9149193487488722626
+    second: iconachie_39
+  - first:
+      213: -4643777114035768932
+    second: iconachie_40
+  - first:
+      213: -7476042856375376379
+    second: iconachie_41
+  - first:
+      213: -7721021624063197593
+    second: iconachie_42
+  - first:
+      213: 1208755075581088835
+    second: iconachie_43
+  - first:
+      213: -7346379384725471967
+    second: iconachie_44
+  - first:
+      213: 7237832172797301218
+    second: iconachie_45
+  - first:
+      213: 4727689120974766188
+    second: iconachie_46
+  - first:
+      213: -1449203208031251178
+    second: iconachie_47
+  - first:
+      213: 4565612666508027222
+    second: iconachie_48
+  - first:
+      213: 4380461443216707487
+    second: iconachie_49
+  - first:
+      213: 57843433215905048
+    second: iconachie_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: iconachie_0
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 902
+        width: 170
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43120da1d73c5b9e0800000000000000
+      internalID: -1606162749999537868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_1
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 899
+        width: 172
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6796c1dcf718630d0800000000000000
+      internalID: -3443422479176144522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_2
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 842
+        width: 80
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c764949ec6de680800000000000000
+      internalID: -8724197153934246838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_3
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 854
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8a9806d14930100800000000000000
+      internalID: 73064872862656750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_4
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 773
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca6a78b46685df90800000000000000
+      internalID: -6929484684489758015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_5
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 773
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada7a92682e307490800000000000000
+      internalID: -7750626615530718502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_6
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 724
+        width: 164
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6416fd320e0f95030800000000000000
+      internalID: 3484080632212971846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_7
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 694
+        width: 174
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5a4cd636da64f30800000000000000
+      internalID: 4559522315314177469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_8
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 724
+        width: 175
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5782a5a8ff2958070800000000000000
+      internalID: 8108048330385926261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_9
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 704
+        width: 93
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392895c0aba5a8c40800000000000000
+      internalID: 5515320448786203283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_10
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 749
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847f6f47f0036e4c0800000000000000
+      internalID: -4258663554687240376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_11
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 720
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc447b3a3dc842520800000000000000
+      internalID: 2676418919177602255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_12
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 628
+        width: 174
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f2083bc6cdac970800000000000000
+      internalID: 8776069183310933813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_13
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 644
+        width: 78
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fef5757d953227d0800000000000000
+      internalID: -2944732255950078223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_14
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 642
+        width: 47
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc5cab010ecf301c0800000000000000
+      internalID: -4538505960175778353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_15
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 660
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb6ab80c2ef0d5b0800000000000000
+      internalID: -5345493292610327569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_16
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 593
+        width: 55
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7563a5c4c4abcd450800000000000000
+      internalID: 6114967230923552343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_17
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 591
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ef42bb674787e30800000000000000
+      internalID: 4501475880851537437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_18
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 590
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd718d819aed5c00800000000000000
+      internalID: 891126212154457590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_19
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 582
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbc73950109d1f40800000000000000
+      internalID: 5700871103211621304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_20
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 538
+        width: 53
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba81d428b8047cd0800000000000000
+      internalID: -2561412701082252612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_21
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 588
+        width: 114
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff12ca8a864f091a0800000000000000
+      internalID: -6804670306613190145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_22
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 614
+        width: 109
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d077d32ad274a430800000000000000
+      internalID: 3793283067382558935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_23
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 585
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce97932c71ebf2030800000000000000
+      internalID: 3472202846978013676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_24
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 593
+        width: 109
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03b1e7beeb3ca240800000000000000
+      internalID: 4804280798970753807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_25
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 410
+        width: 269
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c421821465118def0800000000000000
+      internalID: -83297530948349364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_26
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 408
+        width: 174
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a3f875647ddc500800000000000000
+      internalID: 418227037532011031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_27
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 529
+        width: 174
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04620b5b1dd960690800000000000000
+      internalID: -7636242594138151360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_28
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 545
+        width: 58
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0074ae1d9ba0c320800000000000000
+      internalID: 2576247678168231946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_29
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 541
+        width: 173
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278e7bcda65f36a10800000000000000
+      internalID: 1901633306998859890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_30
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 531
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574349a52f5c15640800000000000000
+      internalID: 5067048700460938357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_31
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 456
+        width: 124
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b704c7bfe8a38600800000000000000
+      internalID: 469404533710391218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_32
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 497
+        width: 165
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc569ed30bf7ad550800000000000000
+      internalID: 6186397433076475340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_33
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 459
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71a34e96d6fbca90800000000000000
+      internalID: -7292463769957719686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_34
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 502
+        width: 77
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38faabb0a2c61160800000000000000
+      internalID: 6995993066765744189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_35
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 453
+        width: 162
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40bc2f5725ad4270800000000000000
+      internalID: 8236420882049577039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_36
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 464
+        width: 75
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e3002216d69c060800000000000000
+      internalID: 6974225761909620334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_37
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 289
+        width: 77
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ba3a4b02f5d7980800000000000000
+      internalID: -8539564724350375024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_38
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 356
+        width: 55
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748b72b3f94fe1b00800000000000000
+      internalID: 801346748447963207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_39
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 413
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c6251b900778fe70800000000000000
+      internalID: 9149193487488722626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_40
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 409
+        width: 35
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c913fcd815dfd8fb0800000000000000
+      internalID: -4643777114035768932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_41
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 351
+        width: 125
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5062624c1a2cf3890800000000000000
+      internalID: -7476042856375376379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_42
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 358
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e7a9a9dbb69d490800000000000000
+      internalID: -7721021624063197593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_43
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 356
+        width: 120
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3441674465c56c010800000000000000
+      internalID: 1208755075581088835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_44
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 208
+        width: 174
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d7f245fda6c0a90800000000000000
+      internalID: -7346379384725471967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_45
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 107
+        width: 174
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e11a737302f17460800000000000000
+      internalID: 7237832172797301218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_46
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 208
+        width: 174
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c600e2805302c9140800000000000000
+      internalID: 4727689120974766188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_47
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 208
+        width: 174
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615d0f94c5563ebe0800000000000000
+      internalID: -1449203208031251178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_48
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 8
+        width: 174
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6552c31d7805c5f30800000000000000
+      internalID: 4565612666508027222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_49
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 107
+        width: 174
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f0a3359768acc30800000000000000
+      internalID: 4380461443216707487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconachie_50
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 107
+        width: 174
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d4c69cb408dc000800000000000000
+      internalID: 57843433215905048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      iconachie_0: -1606162749999537868
+      iconachie_1: -3443422479176144522
+      iconachie_10: -4258663554687240376
+      iconachie_11: 2676418919177602255
+      iconachie_12: 8776069183310933813
+      iconachie_13: -2944732255950078223
+      iconachie_14: -4538505960175778353
+      iconachie_15: -5345493292610327569
+      iconachie_16: 6114967230923552343
+      iconachie_17: 4501475880851537437
+      iconachie_18: 891126212154457590
+      iconachie_19: 5700871103211621304
+      iconachie_2: -8724197153934246838
+      iconachie_20: -2561412701082252612
+      iconachie_21: -6804670306613190145
+      iconachie_22: 3793283067382558935
+      iconachie_23: 3472202846978013676
+      iconachie_24: 4804280798970753807
+      iconachie_25: -83297530948349364
+      iconachie_26: 418227037532011031
+      iconachie_27: -7636242594138151360
+      iconachie_28: 2576247678168231946
+      iconachie_29: 1901633306998859890
+      iconachie_3: 73064872862656750
+      iconachie_30: 5067048700460938357
+      iconachie_31: 469404533710391218
+      iconachie_32: 6186397433076475340
+      iconachie_33: -7292463769957719686
+      iconachie_34: 6995993066765744189
+      iconachie_35: 8236420882049577039
+      iconachie_36: 6974225761909620334
+      iconachie_37: -8539564724350375024
+      iconachie_38: 801346748447963207
+      iconachie_39: 9149193487488722626
+      iconachie_4: -6929484684489758015
+      iconachie_40: -4643777114035768932
+      iconachie_41: -7476042856375376379
+      iconachie_42: -7721021624063197593
+      iconachie_43: 1208755075581088835
+      iconachie_44: -7346379384725471967
+      iconachie_45: 7237832172797301218
+      iconachie_46: 4727689120974766188
+      iconachie_47: -1449203208031251178
+      iconachie_48: 4565612666508027222
+      iconachie_49: 4380461443216707487
+      iconachie_5: -7750626615530718502
+      iconachie_50: 57843433215905048
+      iconachie_6: 3484080632212971846
+      iconachie_7: 4559522315314177469
+      iconachie_8: 8108048330385926261
+      iconachie_9: 5515320448786203283
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

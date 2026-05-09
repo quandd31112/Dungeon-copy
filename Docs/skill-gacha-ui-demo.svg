@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120">
+  <defs>
+    <style>
+      .bg { fill: #12151b; }
+      .root { fill: #1d2430; stroke: #6aa9ff; stroke-width: 4; }
+      .panel { fill: #252e3c; stroke: #3e4b60; stroke-width: 2; }
+      .slot { fill: #303a4a; stroke: #9bb8d9; stroke-width: 2; }
+      .store { fill: #242f2b; stroke: #6bd39a; stroke-width: 4; }
+      .popup { fill: #33283a; stroke: #d28cff; stroke-width: 4; }
+      .button { fill: #384760; stroke: #ffd166; stroke-width: 3; }
+      .dangerButton { fill: #633445; stroke: #ff7b92; stroke-width: 3; }
+      .textBox { fill: #17202c; stroke: #74d6ff; stroke-width: 2; }
+      .imageBox { fill: #192736; stroke: #b8a6ff; stroke-width: 2; }
+      .emptyBox { fill: #2d3037; stroke: #9aa3ad; stroke-width: 2; stroke-dasharray: 8 8; }
+      .lock { fill: #11151b; opacity: 0.72; stroke: #c9d1d9; stroke-width: 2; }
+      .label { fill: #eef3fa; font-family: Arial, Helvetica, sans-serif; font-size: 24px; font-weight: 700; }
+      .small { fill: #cbd6e2; font-family: Arial, Helvetica, sans-serif; font-size: 18px; }
+      .tiny { fill: #aeb9c5; font-family: Arial, Helvetica, sans-serif; font-size: 15px; }
+      .field { fill: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 18px; font-weight: 700; }
+      .hint { fill: #ffd166; font-family: Arial, Helvetica, sans-serif; font-size: 18px; font-weight: 700; }
+      .muted { fill: #8995a3; font-family: Arial, Helvetica, sans-serif; font-size: 16px; }
+      .arrow { stroke: #ffd166; stroke-width: 3; fill: none; marker-end: url(#arrowHead); }
+    </style>
+    <marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#ffd166"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1800" height="1120"/>
+  <text class="label" x="54" y="58">Skill Gacha UI Demo - Inspector-driven layout</text>
+  <text class="small" x="54" y="90">Use this as a visual guide. The code reads references from GameFlowController &gt; Combat Layout Refs &gt; Skill Panel Refs.</text>
+
+  <rect class="root" x="48" y="126" width="1204" height="916" rx="16"/>
+  <text class="label" x="78" y="164">skillgacha</text>
+  <text class="hint" x="222" y="164">Panel Object</text>
+  <text class="tiny" x="78" y="192">Root panel. Assign this to Skill Panel Refs / Panel Object.</text>
+
+  <rect class="panel" x="78" y="218" width="1138" height="84" rx="10"/>
+  <text class="label" x="106" y="267">Skills</text>
+  <rect class="textBox" x="272" y="238" width="300" height="44" rx="6"/>
+  <text class="field" x="292" y="267">Wallet Text</text>
+  <text class="tiny" x="410" y="267">Gold: 999 | Roll: 120</text>
+  <rect class="button" x="748" y="236" width="210" height="48" rx="8"/>
+  <text class="field" x="782" y="267">Gacha Button</text>
+  <rect class="button" x="994" y="236" width="174" height="48" rx="8"/>
+  <text class="field" x="1034" y="267">Close Button</text>
+
+  <text class="label" x="78" y="342">3 Fixed Skill Slots</text>
+
+  <rect class="slot" x="78" y="374" width="340" height="214" rx="12"/>
+  <text class="field" x="102" y="410">ClassSkillSlot</text>
+  <text class="tiny" x="102" y="434">Button = whole slot card</text>
+  <rect class="imageBox" x="102" y="454" width="70" height="70" rx="10"/>
+  <text class="tiny" x="117" y="495">Icon</text>
+  <rect class="textBox" x="188" y="454" width="200" height="32" rx="6"/>
+  <text class="tiny" x="202" y="476">Name Text</text>
+  <rect class="textBox" x="188" y="498" width="200" height="54" rx="6"/>
+  <text class="tiny" x="202" y="529">Description Text</text>
+  <rect class="emptyBox" x="102" y="556" width="122" height="20" rx="5"/>
+  <text class="tiny" x="112" y="572">Empty Object</text>
+
+  <rect class="slot" x="448" y="374" width="340" height="214" rx="12"/>
+  <text class="field" x="472" y="410">GachaSkillSlot</text>
+  <text class="tiny" x="472" y="434">Max 1 equipped gacha skill</text>
+  <rect class="imageBox" x="472" y="454" width="70" height="70" rx="10"/>
+  <text class="tiny" x="487" y="495">Icon</text>
+  <rect class="textBox" x="558" y="454" width="200" height="32" rx="6"/>
+  <text class="tiny" x="572" y="476">Name Text</text>
+  <rect class="textBox" x="558" y="498" width="200" height="54" rx="6"/>
+  <text class="tiny" x="572" y="529">Description Text</text>
+  <rect class="emptyBox" x="472" y="556" width="122" height="20" rx="5"/>
+  <text class="tiny" x="482" y="572">Empty Object</text>
+
+  <rect class="slot" x="818" y="374" width="340" height="214" rx="12"/>
+  <text class="field" x="842" y="410">SoulSkillSlot</text>
+  <text class="tiny" x="842" y="434">From socketed enemy soul</text>
+  <rect class="imageBox" x="842" y="454" width="70" height="70" rx="10"/>
+  <text class="tiny" x="857" y="495">Icon</text>
+  <rect class="textBox" x="928" y="454" width="200" height="32" rx="6"/>
+  <text class="tiny" x="942" y="476">Name Text</text>
+  <rect class="textBox" x="928" y="498" width="200" height="54" rx="6"/>
+  <text class="tiny" x="942" y="529">Description Text</text>
+  <rect class="emptyBox" x="842" y="556" width="122" height="20" rx="5"/>
+  <text class="tiny" x="852" y="572">Empty Object</text>
+
+  <rect class="panel" x="78" y="622" width="548" height="170" rx="12"/>
+  <text class="field" x="104" y="660">Selected Skill Detail</text>
+  <rect class="textBox" x="104" y="680" width="474" height="36" rx="6"/>
+  <text class="tiny" x="122" y="704">Skill Name Text</text>
+  <rect class="textBox" x="104" y="728" width="474" height="46" rx="6"/>
+  <text class="tiny" x="122" y="756">Skill Description Text</text>
+
+  <rect class="panel" x="652" y="622" width="564" height="170" rx="12"/>
+  <text class="field" x="678" y="660">Feedback / Roll Area</text>
+  <rect class="textBox" x="678" y="680" width="508" height="36" rx="6"/>
+  <text class="tiny" x="696" y="704">Notice Text</text>
+  <rect class="imageBox" x="678" y="728" width="206" height="40" rx="8"/>
+  <text class="tiny" x="696" y="754">Gacha Roll Animator</text>
+  <text class="muted" x="902" y="754">Optional trigger: Roll</text>
+
+  <rect class="store" x="78" y="824" width="1138" height="182" rx="14"/>
+  <text class="label" x="104" y="862">gachaskillstore</text>
+  <text class="tiny" x="286" y="862">Child panel inside skillgacha. Put Collection Entries here.</text>
+
+  <g transform="translate(104 884)">
+    <rect class="slot" x="0" y="0" width="168" height="92" rx="10"/>
+    <text class="tiny" x="14" y="24">CollectionEntry_01</text>
+    <rect class="imageBox" x="14" y="36" width="36" height="36" rx="6"/>
+    <rect class="textBox" x="60" y="36" width="86" height="16" rx="4"/>
+    <rect class="textBox" x="60" y="58" width="86" height="16" rx="4"/>
+  </g>
+  <g transform="translate(296 884)">
+    <rect class="slot" x="0" y="0" width="168" height="92" rx="10"/>
+    <text class="tiny" x="14" y="24">CollectionEntry_02</text>
+    <rect class="imageBox" x="14" y="36" width="36" height="36" rx="6"/>
+    <rect class="textBox" x="60" y="36" width="86" height="16" rx="4"/>
+    <rect class="textBox" x="60" y="58" width="86" height="16" rx="4"/>
+  </g>
+  <g transform="translate(488 884)">
+    <rect class="slot" x="0" y="0" width="168" height="92" rx="10"/>
+    <text class="tiny" x="14" y="24">Unlocked entry</text>
+    <rect class="imageBox" x="14" y="36" width="36" height="36" rx="6"/>
+    <rect class="textBox" x="60" y="36" width="86" height="16" rx="4"/>
+    <rect class="textBox" x="60" y="58" width="86" height="16" rx="4"/>
+  </g>
+  <g transform="translate(680 884)">
+    <rect class="slot" x="0" y="0" width="168" height="92" rx="10"/>
+    <text class="tiny" x="14" y="24">Locked entry</text>
+    <rect class="imageBox" x="14" y="36" width="36" height="36" rx="6"/>
+    <rect class="textBox" x="60" y="36" width="86" height="16" rx="4"/>
+    <rect class="lock" x="0" y="0" width="168" height="92" rx="10"/>
+    <text class="field" x="56" y="58">LOCK</text>
+  </g>
+  <g transform="translate(872 884)">
+    <rect class="slot" x="0" y="0" width="168" height="92" rx="10"/>
+    <text class="tiny" x="14" y="24">More entries...</text>
+    <rect class="imageBox" x="14" y="36" width="36" height="36" rx="6"/>
+    <rect class="textBox" x="60" y="36" width="86" height="16" rx="4"/>
+    <rect class="textBox" x="60" y="58" width="86" height="16" rx="4"/>
+  </g>
+
+  <rect class="popup" x="1294" y="126" width="440" height="484" rx="18"/>
+  <text class="label" x="1324" y="166">ResultPopup</text>
+  <text class="tiny" x="1324" y="194">Initially inactive. Shows after rolling.</text>
+  <rect class="imageBox" x="1450" y="216" width="128" height="128" rx="16"/>
+  <text class="field" x="1468" y="286">Skill Icon</text>
+  <rect class="textBox" x="1332" y="374" width="364" height="42" rx="8"/>
+  <text class="field" x="1354" y="402">Skill Name Text</text>
+  <rect class="textBox" x="1332" y="430" width="364" height="70" rx="8"/>
+  <text class="field" x="1354" y="472">Skill Description Text</text>
+  <rect class="button" x="1332" y="526" width="170" height="46" rx="8"/>
+  <text class="field" x="1384" y="556">Equip</text>
+  <rect class="dangerButton" x="1526" y="526" width="170" height="46" rx="8"/>
+  <text class="field" x="1576" y="556">Discard</text>
+  <text class="tiny" x="1332" y="598">If gacha slot is empty</text>
+
+  <rect class="popup" x="1294" y="640" width="440" height="346" rx="18"/>
+  <text class="label" x="1324" y="680">Decision state</text>
+  <text class="tiny" x="1324" y="708">After Result Reveal Seconds = 3</text>
+  <rect class="button" x="1332" y="744" width="364" height="48" rx="8"/>
+  <text class="field" x="1418" y="775">Keep Current Skill</text>
+  <rect class="dangerButton" x="1332" y="812" width="364" height="48" rx="8"/>
+  <text class="field" x="1398" y="843">Replace With New Skill</text>
+  <text class="tiny" x="1332" y="896">If gacha slot already has a skill</text>
+  <rect class="textBox" x="1332" y="924" width="364" height="34" rx="6"/>
+  <text class="tiny" x="1350" y="947">Result Reveal Seconds: 3</text>
+
+  <rect class="panel" x="1294" y="1018" width="440" height="24" rx="8"/>
+  <text class="tiny" x="1310" y="1036">Open Button can live outside this panel on your main HUD.</text>
+
+  <rect class="panel" x="48" y="1060" width="1686" height="36" rx="8"/>
+  <text class="tiny" x="66" y="1084">Legend: blue outline = GameObject panel/root, yellow outline = Button, cyan outline = TextMeshProUGUI, purple outline = Image, black overlay = LockedOverlay/LockedIcon.</text>
+</svg>

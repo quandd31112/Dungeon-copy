@@ -1,0 +1,179 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a6709750690afa43852532a65b6ac05, type: 3}
+  m_Name: Ranger
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterClassConfig
+  className: RANGER
+  classIcon: {fileID: 21300000, guid: 7cb9a610214404710b13bfb3affb681c, type: 3}
+  description: 'High speed and high double attack chance. Legend level-up passive:
+    When dodging, 15% chance to fire a critical countershot.'
+  initialMaxHP: 10
+  initialAttack: 1.2
+  initialArmor: 0
+  initialArmorPenetration: 0.45
+  initialSpeed: 3.2
+  initialCritChance: 0.07
+  initialCritDamage: 1.7
+  initialDoubleAttackRate: 0.12
+  initialDodgeRate: 0.09
+  initialAccuracy: 0.95
+  initialEffectResistance: 0.03
+  exclusiveSkill:
+    skillId: CLASS_RANGER_PIERCING_SHOT
+    skillName: Piercing Shot
+    description: Class skill. Fire a clean shot with strong single target damage.
+    rarity: 1
+    icon: {fileID: 21300000, guid: 7cb9a610214404710b13bfb3affb681c, type: 3}
+    effectType: 0
+    statusEffect: 0
+    triggerChance: 0.055
+    cooldown: 8
+    castDuration: 0.78
+    powerMultiplier: 1.35
+    hitCount: 1
+    flatPower: 0.5
+    statusDuration: 0
+    statusMagnitude: 0
+  levelUpOptions:
+  - statType: 1
+    amount: 1
+    weight: 12
+    rarity: 0
+    specialId: 
+    displayName: Ferocity
+    description: Increase base attack by 1.
+  - statType: 0
+    amount: 1
+    weight: 10
+    rarity: 0
+    specialId: 
+    displayName: Vitality
+    description: Increase base max HP by 1.
+  - statType: 2
+    amount: 1
+    weight: 8
+    rarity: 0
+    specialId: 
+    displayName: Iron Guard
+    description: Increase base defense by 1.
+  - statType: 4
+    amount: 0.03
+    weight: 5
+    rarity: 1
+    specialId: 
+    displayName: Swiftness
+    description: Increase base speed by 0.03.
+  - statType: 5
+    amount: 0.01
+    weight: 5
+    rarity: 1
+    specialId: 
+    displayName: Critical Eye
+    description: Increase critical chance by 1%.
+  - statType: 6
+    amount: 0.04
+    weight: 8
+    rarity: 0
+    specialId: 
+    displayName: Executioner
+    description: Increase critical damage by 4%.
+  - statType: 7
+    amount: 0.05
+    weight: 5
+    rarity: 1
+    specialId: 
+    displayName: Twin Assault
+    description: Increase double attack chance by 5%.
+  - statType: 1
+    amount: 2
+    weight: 2
+    rarity: 1
+    specialId: 
+    displayName: Ferocity
+    description: Increase base attack by 2.
+  - statType: 0
+    amount: 3
+    weight: 1
+    rarity: 2
+    specialId: 
+    displayName: Vitality
+    description: Increase base max HP by 3.
+  - statType: 4
+    amount: 0.05
+    weight: 2
+    rarity: 1
+    specialId: 
+    displayName: Swiftness
+    description: Increase base speed by 0.05.
+  - statType: 5
+    amount: 0.02
+    weight: 2
+    rarity: 1
+    specialId: 
+    displayName: Critical Eye
+    description: Increase critical chance by 2%.
+  - statType: 6
+    amount: 0.08
+    weight: 3
+    rarity: 1
+    specialId: 
+    displayName: Executioner
+    description: Increase critical damage by 8%.
+  - statType: 8
+    amount: 0.03
+    weight: 11
+    rarity: 0
+    specialId: 
+    displayName: Shadowstep
+    description: Increase dodge chance by 3%.
+  - statType: 3
+    amount: 0.06
+    weight: 14
+    rarity: 0
+    specialId: 
+    displayName: Sunder
+    description: Increase armor penetration by 0.06.
+  - statType: 3
+    amount: 0.12
+    weight: 3
+    rarity: 1
+    specialId: 
+    displayName: Sunder
+    description: Increase armor penetration by 0.12.
+  - statType: 1
+    amount: 0
+    weight: 2.4
+    rarity: 1
+    specialId: RANGER_TREASURE_HUNTER
+    displayName: Treasure Hunter
+    description: 'Rare trait: Gain 20% more gold from enemy rewards.'
+  - statType: 1
+    amount: 0
+    weight: 1.15
+    rarity: 2
+    specialId: RANGER_EVASIVE_SHOT
+    displayName: Evasive Shot
+    description: 'Epic trait: After dodging, your next attack gains +35% crit chance
+      and +35% crit damage.'
+  skillTreeConfig:
+  - statType: 3
+    amount: 0.3
+    weight: 12
+  - statType: 6
+    amount: 0.12
+    weight: 12
+  - statType: 8
+    amount: 0.06
+    weight: 8
+  - statType: 0
+    amount: 1
+    weight: 8

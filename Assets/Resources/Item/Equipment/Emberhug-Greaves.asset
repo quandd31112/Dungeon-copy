@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 867df0b3b4f394f0d87c94f6cb28c02b, type: 3}
+  m_Name: Emberhug Greaves
+  m_EditorClassIdentifier: Assembly-CSharp::ItemConfig
+  itemName: Emberhug Greaves
+  itemIcon: {fileID: -4530418330049493915, guid: fe387e1edb4ff4f7d92c18a584ddf175, type: 3}
+  slot: 3
+  category: 0
+  rarity: 3
+  setId: SET_EMBERHUG
+  setDisplayName: Emberhug Set
+  setPieceCount: 4
+  setBonusDescription: 2pc +Attack; 4pc +Speed and effect resistance.
+  setBonusRequiredPieces: 2
+  setBonusHp: 16.02
+  setBonusAttack: 1.7
+  setBonusArmor: 1.08
+  setBonusArmorPenetration: 0.32
+  setBonusSpeed: 0.14
+  setBonusEffectResistance: 0.039
+  hpBonus: 263.39
+  attackBonus: 0
+  armorBonus: 12.07
+  armorPenetrationBonus: 0
+  speedBonus: 0
+  effectResistanceBonus: 0.036
+  weaponEffect: 0
+  effectChance: 0
+  effectMagnitude: 0
+  buyPrice: 939
+  sellPrice: 469
+  effectType: 0
+  effectAmount: 0
+  effectDuration: 0

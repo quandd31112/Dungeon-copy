@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a6709750690afa43852532a65b6ac05, type: 3}
+  m_Name: Tanker
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterClassConfig
+  className: TANKER
+  classIcon: {fileID: 21300000, guid: 7b52e1fb1404348b386b4bd16566cda7, type: 3}
+  description: 'High armor and high health. Legend level-up passive: Regenerate 1%
+    max HP per second and gain an 8% chance to reflect 10% of damage taken.'
+  initialMaxHP: 20
+  initialAttack: 1.25
+  initialArmor: 3.5
+  initialArmorPenetration: 0.1
+  initialSpeed: 0.85
+  initialCritChance: 0.03
+  initialCritDamage: 1.3
+  initialDoubleAttackRate: 0.01
+  initialDodgeRate: 0.02
+  initialAccuracy: 0.9
+  initialEffectResistance: 0.1
+  exclusiveSkill:
+    skillId: CLASS_TANKER_BULWARK_PULSE
+    skillName: Bulwark Pulse
+    description: Class skill. Brace yourself with a sturdy defense buff.
+    rarity: 1
+    icon: {fileID: 21300000, guid: 7b52e1fb1404348b386b4bd16566cda7, type: 3}
+    effectType: 5
+    statusEffect: 7
+    triggerChance: 0.05
+    cooldown: 12
+    castDuration: 0.85
+    powerMultiplier: 0
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 5
+    statusMagnitude: 3.5
+  levelUpOptions:
+  - statType: 1
+    amount: 1
+    weight: 10
+    rarity: 0
+    specialId: 
+    displayName: Ferocity
+    description: Increase base attack by 1.
+  - statType: 0
+    amount: 1
+    weight: 13
+    rarity: 0
+    specialId: 
+    displayName: Vitality
+    description: Increase base max HP by 1.
+  - statType: 2
+    amount: 1
+    weight: 13
+    rarity: 0
+    specialId: 
+    displayName: Iron Guard
+    description: Increase base defense by 1.
+  - statType: 4
+    amount: 0.03
+    weight: 3
+    rarity: 1
+    specialId: 
+    displayName: Swiftness
+    description: Increase base speed by 0.03.
+  - statType: 5
+    amount: 0.01
+    weight: 3
+    rarity: 1
+    specialId: 
+    displayName: Critical Eye
+    description: Increase critical chance by 1%.
+  - statType: 6
+    amount: 0.03
+    weight: 3
+    rarity: 1
+    specialId: 
+    displayName: Executioner
+    description: Increase critical damage by 3%.
+  - statType: 7
+    amount: 0.05
+    weight: 3
+    rarity: 1
+    specialId: 
+    displayName: Twin Assault
+    description: Increase double attack chance by 5%.
+  - statType: 1
+    amount: 2
+    weight: 2
+    rarity: 1
+    specialId: 
+    displayName: Ferocity
+    description: Increase base attack by 2.
+  - statType: 0
+    amount: 3
+    weight: 4
+    rarity: 1
+    specialId: 
+    displayName: Vitality
+    description: Increase base max HP by 3.
+  - statType: 4
+    amount: 0.05
+    weight: 1
+    rarity: 2
+    specialId: 
+    displayName: Swiftness
+    description: Increase base speed by 0.05.
+  - statType: 5
+    amount: 0.02
+    weight: 1
+    rarity: 2
+    specialId: 
+    displayName: Critical Eye
+    description: Increase critical chance by 2%.
+  - statType: 6
+    amount: 0.06
+    weight: 1
+    rarity: 2
+    specialId: 
+    displayName: Executioner
+    description: Increase critical damage by 6%.
+  - statType: 8
+    amount: 0.04
+    weight: 11
+    rarity: 0
+    specialId: 
+    displayName: Shadowstep
+    description: Increase dodge chance by 4%.
+  - statType: 3
+    amount: 0.08
+    weight: 13
+    rarity: 0
+    specialId: 
+    displayName: Sunder
+    description: Increase armor penetration by 0.08.
+  - statType: 3
+    amount: 0.15
+    weight: 3
+    rarity: 1
+    specialId: 
+    displayName: Sunder
+    description: Increase armor penetration by 0.15.
+  - statType: 1
+    amount: 0
+    weight: 2.5
+    rarity: 1
+    specialId: TANKER_FORTRESS_HEART
+    displayName: Fortress Heart
+    description: 'Rare trait: Regenerate 0.4% max HP/s and gain +15% effect resistance.'
+  - statType: 1
+    amount: 0
+    weight: 1.2
+    rarity: 2
+    specialId: TANKER_LAST_STAND
+    displayName: Last Stand
+    description: 'Epic trait: While below 40% HP, gain +3 Armor and +0.8 Speed.'
+  skillTreeConfig:
+  - statType: 2
+    amount: 1.5
+    weight: 12
+  - statType: 0
+    amount: 2
+    weight: 12
+  - statType: 8
+    amount: 0.1
+    weight: 8
+  - statType: 1
+    amount: 0.75
+    weight: 8

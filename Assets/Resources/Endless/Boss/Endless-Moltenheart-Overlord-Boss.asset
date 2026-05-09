@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: Endless - Moltenheart Overlord (Boss)
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Moltenheart Overlord (Boss)
+  enemyImage: {fileID: -8419024768148562069, guid: ee36a0bc7dee74a2da847bfeed0e0b0b, type: 3}
+  isBoss: 1
+  level: 1
+  hp: 19.12
+  atk: 2.01
+  armor: 1.34
+  armorPenetration: 0.35
+  speed: 1.23
+  critChance: 0.042
+  critDamage: 1.35
+  doubleAttackRate: 0.0247
+  dodgeRate: 0.0208
+  accuracy: 0.88
+  effectResistance: 0.0744
+  onHitEffect: 2
+  effectChance: 0.08
+  effectDuration: 1.65
+  exclusiveSkill:
+    skillId: BOSS_MOLTENHEART_OVERLORD_BOSS_SOUL_SKILL
+    skillName: Molten Edict
+    description: Soul skill from Moltenheart Overlord (Boss). Balanced around steady automatic combat triggers.
+    rarity: 4
+    icon: {fileID: 21300000, guid: 65c14cc4c97b5430eaca568f4a472d13, type: 3}
+    effectType: 3
+    statusEffect: 2
+    triggerChance: 0.026
+    cooldown: 18.2
+    castDuration: 1.12
+    powerMultiplier: 0.724
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 2.2
+    statusMagnitude: 3.15
+  bossId: MOLTENHEART_OVERLORD
+  bossArchetype: 5
+  bossTheme: Spreadsheet story boss
+  bossPassiveName: Moltenheart Overlord Spark
+  bossPassiveDescription: A signature boss rhythm tuned from the spreadsheet progression.
+  bossSkills:
+  - skillName: Cozy Fire Breath
+    description: Applies a burning flame.
+    cooldown: 12
+    triggerChance: 0.035
+  - skillName: Wing Bonk
+    description: A strong hit that may stun.
+    cooldown: 14.5
+    triggerChance: 0.035
+  firstClearGoldBonus: 2660
+  firstClearRewardItems:
+  - {fileID: 11400000, guid: b1244c7473e561084c9f02bfb5260a6b, type: 2}
+  - {fileID: 11400000, guid: 86115627f934018351dbeda292e8604f, type: 2}
+  firstClearUnlockText: First clear reward unlocked.
+  echoName: Echo of Moltenheart Overlord
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 0
+  minGoldReward: 16
+  maxGoldReward: 38
+  lootTable:
+  - item: {fileID: 11400000, guid: b1244c7473e561084c9f02bfb5260a6b, type: 2}
+    dropChance: 0.01
+  - item: {fileID: 11400000, guid: 86115627f934018351dbeda292e8604f, type: 2}
+    dropChance: 0.01
+  soul:
+    soulDisplayName: Moltenheart Overlord (Boss) Soul
+    soulDescription: A small soul from Moltenheart Overlord (Boss), granting stats
+      inspired by this foe.
+    soulImage: {fileID: 0}
+    soulRarity: 3
+    unlockChanceOverride: 0.12
+    hpBonus: 83.659
+    attackBonus: 16.597
+    armorBonus: 0.818
+    armorPenetrationBonus: 0.46
+    speedBonus: 0.103
+    effectResistanceBonus: 0.074
+    weaponEffect: 3
+    effectChance: 0.175
+    effectMagnitude: 7.6

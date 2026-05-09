@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: Endless - Snowdrift Golem
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Snowdrift Golem
+  enemyImage: {fileID: -4093987921198194536, guid: e05a958f174734320bc10501a06d700f, type: 3}
+  isBoss: 0
+  level: 1
+  hp: 7
+  atk: 0.92
+  armor: 0.52
+  armorPenetration: 0.17
+  speed: 1.03
+  critChance: 0.03
+  critDamage: 1.32
+  doubleAttackRate: 0.0168
+  dodgeRate: 0.0165
+  accuracy: 0.9
+  effectResistance: 0.0384
+  onHitEffect: 1
+  effectChance: 0.0504
+  effectDuration: 1.5
+  exclusiveSkill:
+    skillId: ENEMY_SNOWDRIFT_GOLEM_SOUL_SKILL
+    skillName: Frost Lock
+    description: Soul skill from Snowdrift Golem. Balanced around steady automatic combat triggers.
+    rarity: 2
+    icon: {fileID: 21300000, guid: c6b02fe89925f4e30bf1ada78f836d4b, type: 3}
+    effectType: 3
+    statusEffect: 1
+    triggerChance: 0.0184
+    cooldown: 14.78
+    castDuration: 0.87
+    powerMultiplier: 0.544
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 0.97
+    statusMagnitude: 0
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 0
+  minGoldReward: 6
+  maxGoldReward: 13
+  lootTable:
+  - item: {fileID: 11400000, guid: c8fcf2051292b6abf91315556da452c5, type: 2}
+    dropChance: 0.04
+  - item: {fileID: 11400000, guid: ce7faec69dd31f63835d3c88a8848eff, type: 2}
+    dropChance: 0.04
+  soul:
+    soulDisplayName: Snowdrift Golem Soul
+    soulDescription: A small soul from Snowdrift Golem, granting stats inspired by
+      this foe.
+    soulImage: {fileID: 0}
+    soulRarity: 1
+    unlockChanceOverride: 0.0834
+    hpBonus: 3.85
+    attackBonus: 1.68
+    armorBonus: 0.29
+    armorPenetrationBonus: 0.08
+    speedBonus: 0.05
+    effectResistanceBonus: 0.033
+    weaponEffect: 1
+    effectChance: 0.06
+    effectMagnitude: 1.5

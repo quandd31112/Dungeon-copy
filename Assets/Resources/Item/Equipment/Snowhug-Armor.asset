@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 867df0b3b4f394f0d87c94f6cb28c02b, type: 3}
+  m_Name: Snowhug Armor
+  m_EditorClassIdentifier: Assembly-CSharp::ItemConfig
+  itemName: Snowhug Armor
+  itemIcon: {fileID: 8862275065493730584, guid: 864d5c8dbbd7343598415899dee11598, type: 3}
+  slot: 2
+  category: 0
+  rarity: 2
+  setId: SET_SNOWHUG
+  setDisplayName: Snowhug Set
+  setPieceCount: 3
+  setBonusDescription: 2pc +Effect resistance; 3pc adds frosty control.
+  setBonusRequiredPieces: 2
+  setBonusHp: 10.18
+  setBonusAttack: 1.08
+  setBonusArmor: 0.69
+  setBonusArmorPenetration: 0.2
+  setBonusSpeed: 0.09
+  setBonusEffectResistance: 0.031
+  hpBonus: 148.02
+  attackBonus: 0
+  armorBonus: 5.81
+  armorPenetrationBonus: 0
+  speedBonus: -0.06
+  effectResistanceBonus: 0.041
+  weaponEffect: 0
+  effectChance: 0
+  effectMagnitude: 0
+  buyPrice: 441
+  sellPrice: 220
+  effectType: 0
+  effectAmount: 0
+  effectDuration: 0

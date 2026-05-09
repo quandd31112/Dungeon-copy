@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: Endless - Lava Lump Golem
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Lava Lump Golem
+  enemyImage: {fileID: -3180619178420385107, guid: d79bf5f9ff68d48aaa2a77afe101d7aa, type: 3}
+  isBoss: 0
+  level: 1
+  hp: 8.16
+  atk: 1.1
+  armor: 0.75
+  armorPenetration: 0.22
+  speed: 1.14
+  critChance: 0.0358
+  critDamage: 1.35
+  doubleAttackRate: 0.0195
+  dodgeRate: 0.0192
+  accuracy: 0.9
+  effectResistance: 0.0322
+  onHitEffect: 2
+  effectChance: 0.055
+  effectDuration: 1.5
+  exclusiveSkill:
+    skillId: ENEMY_LAVA_LUMP_GOLEM_SOUL_SKILL
+    skillName: Ember Brand
+    description: Soul skill from Lava Lump Golem. Balanced around steady automatic combat triggers.
+    rarity: 2
+    icon: {fileID: 21300000, guid: 65c14cc4c97b5430eaca568f4a472d13, type: 3}
+    effectType: 3
+    statusEffect: 2
+    triggerChance: 0.02
+    cooldown: 15.98
+    castDuration: 0.95
+    powerMultiplier: 0.581
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 1.8
+    statusMagnitude: 1.4
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 0
+  minGoldReward: 7
+  maxGoldReward: 15
+  lootTable:
+  - item: {fileID: 11400000, guid: fc455de0a4b9338fd01ca1c68b2004fe, type: 2}
+    dropChance: 0.02
+  - item: {fileID: 11400000, guid: a23ca6a5cb89ab75ecad4e758114bc83, type: 2}
+    dropChance: 0.02
+  soul:
+    soulDisplayName: Lava Lump Golem Soul
+    soulDescription: A small soul from Lava Lump Golem, granting stats inspired by
+      this foe.
+    soulImage: {fileID: 0}
+    soulRarity: 2
+    unlockChanceOverride: 0.0694
+    hpBonus: 7.11
+    attackBonus: 3.34
+    armorBonus: 0.48
+    armorPenetrationBonus: 0.14
+    speedBonus: 0.05
+    effectResistanceBonus: 0.028
+    weaponEffect: 3
+    effectChance: 0.08
+    effectMagnitude: 6.64

@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: LV03-Bowy Piglet
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Bowy Piglet
+  enemyImage: {fileID: 1996146606774854400, guid: 0fe11a872065349a4ae28950eccf90f0, type: 3}
+  isBoss: 0
+  level: 3
+  hp: 20.7
+  atk: 3.04
+  armor: 0.3
+  armorPenetration: 0.22
+  speed: 2.11
+  critChance: 0.0726
+  critDamage: 1.66
+  doubleAttackRate: 0.0399
+  dodgeRate: 0.0337
+  accuracy: 0.8742
+  effectResistance: 0.0308
+  onHitEffect: 0
+  effectChance: 0
+  effectDuration: 0
+  exclusiveSkill:
+    skillId: ENEMY_BOWY_PIGLET_SOUL_SKILL
+    skillName: Focused Shot
+    description: Soul skill from Bowy Piglet. Balanced around steady automatic combat triggers.
+    rarity: 0
+    icon: {fileID: 21300000, guid: 65efcba40799e48108aa3975cbe8de60, type: 3}
+    effectType: 0
+    statusEffect: 0
+    triggerChance: 0.0345
+    cooldown: 8.68
+    castDuration: 0.732
+    powerMultiplier: 1.1254
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 0
+    statusMagnitude: 0
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 10
+  minGoldReward: 4
+  maxGoldReward: 10
+  lootTable:
+  - item: {fileID: 11400000, guid: fdaacf7a5f10da33fd7c577c011d4fed, type: 2}
+    dropChance: 0.09
+  - item: {fileID: 11400000, guid: ac1bd08092484960df463e8c9c31c676, type: 2}
+    dropChance: 0.09
+  soul:
+    soulDisplayName: Bowy Piglet Soul
+    soulDescription: A small soul from Bowy Piglet, granting stats inspired by this
+      foe.
+    soulImage: {fileID: 0}
+    soulRarity: 0
+    unlockChanceOverride: 0.1079
+    hpBonus: 0.25
+    attackBonus: 0.17
+    armorBonus: 0.02
+    armorPenetrationBonus: 0.02
+    speedBonus: 0.05
+    effectResistanceBonus: 0.009
+    weaponEffect: 0
+    effectChance: 0
+    effectMagnitude: 0

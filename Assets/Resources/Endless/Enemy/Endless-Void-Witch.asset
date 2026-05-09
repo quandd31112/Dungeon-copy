@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: Endless - Void Witch
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Void Witch
+  enemyImage: {fileID: -2947526863502713391, guid: 6dda9fe844da74cc9b090854b5eb3ddc, type: 3}
+  isBoss: 0
+  level: 1
+  hp: 9.13
+  atk: 1.23
+  armor: 0.67
+  armorPenetration: 0.22
+  speed: 1.46
+  critChance: 0.05
+  critDamage: 1.35
+  doubleAttackRate: 0.02
+  dodgeRate: 0.0227
+  accuracy: 0.9
+  effectResistance: 0.0595
+  onHitEffect: 5
+  effectChance: 0.055
+  effectDuration: 1.75
+  exclusiveSkill:
+    skillId: ENEMY_WITCH_VOID_SOUL_SKILL
+    skillName: Void Feint
+    description: Soul skill from Void Witch. Balanced around steady automatic combat triggers.
+    rarity: 3
+    icon: {fileID: 21300000, guid: e93e1a7908238456c88b3edf4b32456e, type: 3}
+    effectType: 3
+    statusEffect: 5
+    triggerChance: 0.0216
+    cooldown: 17.18
+    castDuration: 1.03
+    powerMultiplier: 0.617
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 1.41
+    statusMagnitude: 0
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 0
+  minGoldReward: 8
+  maxGoldReward: 18
+  lootTable:
+  - item: {fileID: 11400000, guid: 88abf7581dcbde6bd76a2cfea64dcbe7, type: 2}
+    dropChance: 0.01
+  - item: {fileID: 11400000, guid: f1ca7e1d4b5987ea636b88aa02fca413, type: 2}
+    dropChance: 0.01
+  soul:
+    soulDisplayName: Void Witch Soul
+    soulDescription: A void mage soul that sharpens spell-like blind pressure.
+    soulImage: {fileID: 0}
+    soulRarity: 3
+    unlockChanceOverride: 0.053
+    hpBonus: 11
+    attackBonus: 9.8
+    armorBonus: 0.34
+    armorPenetrationBonus: 0.45
+    speedBonus: 0.07
+    effectResistanceBonus: 0.051
+    weaponEffect: 2
+    effectChance: 0.12
+    effectMagnitude: 2.6

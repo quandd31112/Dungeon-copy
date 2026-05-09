@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 867df0b3b4f394f0d87c94f6cb28c02b, type: 3}
+  m_Name: Shellsnug-Greaves
+  m_EditorClassIdentifier: Assembly-CSharp::ItemConfig
+  itemName: Shellsnug Greaves
+  itemIcon: {fileID: -5455822133334745030, guid: 1c18b8452c22b4f9a9ada539a87ab2fa, type: 3}
+  slot: 3
+  category: 0
+  rarity: 2
+  setId: SET_SHELLSNUG
+  setDisplayName: Shellsnug Set
+  setPieceCount: 3
+  setBonusDescription: 2pc +Armor; 3pc +HP and effect resistance.
+  setBonusRequiredPieces: 2
+  setBonusHp: 7.56
+  setBonusAttack: 0.8
+  setBonusArmor: 0.51
+  setBonusArmorPenetration: 0.15
+  setBonusSpeed: 0.07
+  setBonusEffectResistance: 0.031
+  hpBonus: 43.71
+  attackBonus: 0
+  armorBonus: 2
+  armorPenetrationBonus: 0
+  speedBonus: 0
+  effectResistanceBonus: 0.029
+  weaponEffect: 0
+  effectChance: 0
+  effectMagnitude: 0
+  buyPrice: 153
+  sellPrice: 76
+  effectType: 0
+  effectAmount: 0
+  effectDuration: 0

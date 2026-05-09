@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#30231d"/>
+      <stop offset="1" stop-color="#171412"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f0c979"/>
+      <stop offset="0.5" stop-color="#d7a44d"/>
+      <stop offset="1" stop-color="#b8792b"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#f4d992"/>
+      <stop offset="1" stop-color="#c98c34"/>
+    </linearGradient>
+    <linearGradient id="darkPanel" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#2d221e"/>
+      <stop offset="1" stop-color="#171210"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <style>
+      .title { font-family: Impact, Arial Black, sans-serif; font-size: 42px; letter-spacing: 1px; fill: #211711; }
+      .section { font-family: Impact, Arial Black, sans-serif; font-size: 26px; fill: #241914; }
+      .label { font-family: Arial, sans-serif; font-size: 18px; fill: #2a1d16; }
+      .tiny { font-family: Arial, sans-serif; font-size: 14px; fill: #33251d; }
+      .white { fill: #f8ead0; }
+      .muted { fill: #8b735b; }
+      .buttonText { font-family: Impact, Arial Black, sans-serif; font-size: 24px; fill: #fff2cf; letter-spacing: 1px; }
+      .nodeText { font-family: Arial, sans-serif; font-size: 13px; fill: #fff2cf; text-anchor: middle; }
+      .smallCap { font-family: Impact, Arial Black, sans-serif; font-size: 18px; fill: #fff2cf; letter-spacing: 1px; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect x="30" y="30" width="1540" height="940" rx="26" fill="#0d0b0a" opacity="0.35"/>
+
+  <text x="80" y="86" class="buttonText">ENDLESS DUNGEON UI DEMO</text>
+  <text x="80" y="116" class="tiny white">manual inspector setup only: all buttons, slots, panels, and node cards are placed by hand</text>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="150" width="700" height="770" rx="18" fill="url(#paper)" stroke="#6d3b13" stroke-width="5"/>
+    <rect x="92" y="174" width="656" height="80" rx="10" fill="#ecd18a" stroke="#805019" stroke-width="3"/>
+    <text x="120" y="226" class="title">ENDLESS DUNGEON</text>
+    <text x="120" y="248" class="tiny">save page shown after pressing the endless dungeon button</text>
+
+    <rect x="95" y="282" width="650" height="92" rx="12" fill="#2b201c" stroke="#8a5924" stroke-width="3"/>
+    <text x="122" y="322" class="smallCap">BEST RECORD</text>
+    <text x="122" y="352" class="label white">highest floor reached</text>
+    <text x="596" y="350" font-family="Impact, Arial Black, sans-serif" font-size="54" fill="#ffd66e" text-anchor="middle">37</text>
+
+    <g>
+      <rect x="95" y="405" width="650" height="120" rx="12" fill="url(#panel)" stroke="#7a4918" stroke-width="3"/>
+      <circle cx="145" cy="465" r="36" fill="#f7ead1" stroke="#33231a" stroke-width="3"/>
+      <text x="145" y="474" class="section" text-anchor="middle">1</text>
+      <text x="205" y="445" class="section">slot 1</text>
+      <text x="205" y="474" class="label">class: knight    floor: 37    gold: 480</text>
+      <text x="205" y="501" class="tiny">last route: combat - shop - elite - boss</text>
+      <rect x="590" y="430" width="128" height="48" rx="8" fill="#7d291e"/>
+      <text x="654" y="463" class="buttonText" font-size="20" text-anchor="middle">continue</text>
+    </g>
+
+    <g>
+      <rect x="95" y="545" width="650" height="120" rx="12" fill="#e2bb6a" stroke="#7a4918" stroke-width="3"/>
+      <circle cx="145" cy="605" r="36" fill="#f7ead1" stroke="#33231a" stroke-width="3"/>
+      <text x="145" y="614" class="section" text-anchor="middle">2</text>
+      <text x="205" y="585" class="section">slot 2</text>
+      <text x="205" y="614" class="label">no active endless run</text>
+      <text x="205" y="641" class="tiny">best floor: 12</text>
+      <rect x="590" y="570" width="128" height="48" rx="8" fill="#315d2a"/>
+      <text x="654" y="603" class="buttonText" font-size="20" text-anchor="middle">new run</text>
+    </g>
+
+    <g>
+      <rect x="95" y="685" width="650" height="120" rx="12" fill="#e2bb6a" stroke="#7a4918" stroke-width="3"/>
+      <circle cx="145" cy="745" r="36" fill="#f7ead1" stroke="#33231a" stroke-width="3"/>
+      <text x="145" y="754" class="section" text-anchor="middle">3</text>
+      <text x="205" y="725" class="section">slot 3</text>
+      <text x="205" y="754" class="label">empty</text>
+      <text x="205" y="781" class="tiny">best floor: 0</text>
+      <rect x="590" y="710" width="128" height="48" rx="8" fill="#315d2a"/>
+      <text x="654" y="743" class="buttonText" font-size="20" text-anchor="middle">new run</text>
+    </g>
+
+    <rect x="95" y="835" width="150" height="54" rx="9" fill="#8d2c22"/>
+    <text x="170" y="871" class="buttonText" font-size="22" text-anchor="middle">back</text>
+    <rect x="270" y="835" width="210" height="54" rx="9" fill="#4b372c"/>
+    <text x="375" y="871" class="buttonText" font-size="22" text-anchor="middle">delete slot</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="830" y="150" width="700" height="770" rx="18" fill="url(#paper)" stroke="#6d3b13" stroke-width="5"/>
+    <rect x="852" y="174" width="656" height="80" rx="10" fill="#ecd18a" stroke="#805019" stroke-width="3"/>
+    <text x="880" y="226" class="title">RUN PANEL</text>
+    <text x="880" y="248" class="tiny">single simple panel: map, combat, build, shop, reward</text>
+
+    <rect x="855" y="280" width="330" height="300" rx="14" fill="url(#darkPanel)" stroke="#8a5924" stroke-width="3"/>
+    <text x="880" y="315" class="smallCap">ROUTE</text>
+    <path d="M940 365 C990 400 1030 400 1080 365" fill="none" stroke="#d9a94e" stroke-width="5"/>
+    <path d="M940 365 C985 440 1035 475 1080 520" fill="none" stroke="#d9a94e" stroke-width="5"/>
+    <path d="M1080 365 C1125 440 1130 475 1080 520" fill="none" stroke="#d9a94e" stroke-width="5"/>
+    <circle cx="940" cy="365" r="34" fill="#7d291e" stroke="#f0d691" stroke-width="4"/>
+    <text x="940" y="370" class="nodeText">combat</text>
+    <circle cx="1080" cy="365" r="34" fill="#315d2a" stroke="#f0d691" stroke-width="4"/>
+    <text x="1080" y="370" class="nodeText">shop</text>
+    <circle cx="940" cy="520" r="34" fill="#544087" stroke="#f0d691" stroke-width="4"/>
+    <text x="940" y="525" class="nodeText">skill</text>
+    <circle cx="1080" cy="520" r="34" fill="#8b5b22" stroke="#f0d691" stroke-width="4"/>
+    <text x="1080" y="525" class="nodeText">elite</text>
+    <circle cx="1160" cy="445" r="34" fill="#23201e" stroke="#a89163" stroke-width="4"/>
+    <text x="1160" y="450" class="nodeText">locked</text>
+
+    <rect x="1210" y="280" width="275" height="300" rx="14" fill="#2b201c" stroke="#8a5924" stroke-width="3"/>
+    <text x="1235" y="315" class="smallCap">COMBAT</text>
+    <text x="1235" y="350" class="label white">floor 18</text>
+    <rect x="1235" y="382" width="220" height="28" rx="14" fill="#4d1b16"/>
+    <rect x="1235" y="382" width="160" height="28" rx="14" fill="#d3422e"/>
+    <text x="1235" y="430" class="tiny white">player hp</text>
+    <rect x="1235" y="462" width="220" height="28" rx="14" fill="#4d1b16"/>
+    <rect x="1235" y="462" width="120" height="28" rx="14" fill="#d3422e"/>
+    <text x="1235" y="510" class="tiny white">enemy hp, no level text</text>
+    <rect x="1235" y="530" width="220" height="36" rx="8" fill="#7d291e"/>
+    <text x="1345" y="555" class="buttonText" font-size="18" text-anchor="middle">attack</text>
+
+    <rect x="855" y="610" width="300" height="260" rx="14" fill="#ecd18a" stroke="#805019" stroke-width="3"/>
+    <text x="880" y="646" class="section">build</text>
+    <text x="880" y="678" class="label">gold: 146</text>
+    <text x="880" y="708" class="label">skill: flame cut | dash | soul bite</text>
+    <text x="880" y="738" class="label">soul: ice wolf</text>
+    <text x="880" y="768" class="label">gear: sword | armor | ring</text>
+    <text x="880" y="798" class="label">buffs: sharp edge x3</text>
+    <text x="880" y="828" class="label">buffs: thick skin x2</text>
+
+    <rect x="1180" y="610" width="305" height="260" rx="14" fill="#ecd18a" stroke="#805019" stroke-width="3"/>
+    <text x="1205" y="646" class="section">shop / reward</text>
+    <g>
+      <rect x="1205" y="670" width="120" height="70" rx="8" fill="#2b201c"/>
+      <text x="1265" y="700" class="nodeText">gear</text>
+      <text x="1265" y="722" class="nodeText">35g</text>
+      <rect x="1345" y="670" width="120" height="70" rx="8" fill="#2b201c"/>
+      <text x="1405" y="700" class="nodeText">skill</text>
+      <text x="1405" y="722" class="nodeText">50g</text>
+      <rect x="1205" y="760" width="120" height="70" rx="8" fill="#2b201c"/>
+      <text x="1265" y="790" class="nodeText">soul</text>
+      <text x="1265" y="812" class="nodeText">42g</text>
+      <rect x="1345" y="760" width="120" height="70" rx="8" fill="#2b201c"/>
+      <text x="1405" y="790" class="nodeText">buff</text>
+      <text x="1405" y="812" class="nodeText">28g</text>
+    </g>
+  </g>
+</svg>

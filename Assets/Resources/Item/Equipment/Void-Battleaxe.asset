@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 867df0b3b4f394f0d87c94f6cb28c02b, type: 3}
+  m_Name: Void Battleaxe
+  m_EditorClassIdentifier: Assembly-CSharp::ItemConfig
+  itemName: Void Battleaxe
+  itemIcon: {fileID: 4309978768544593734, guid: b63263a240fbb4ec29d6f566072b4f78, type: 3}
+  slot: 0
+  category: 0
+  rarity: 4
+  setId: SET_VOID
+  setDisplayName: Void Set
+  setPieceCount: 8
+  setBonusDescription: 4pc +Attack, armor penetration, speed, and void resistance.
+  setBonusRequiredPieces: 4
+  setBonusHp: 120
+  setBonusAttack: 24
+  setBonusArmor: 8
+  setBonusArmorPenetration: 5
+  setBonusSpeed: 0.12
+  setBonusEffectResistance: 0.08
+  hpBonus: 0
+  attackBonus: 335
+  armorBonus: 0
+  armorPenetrationBonus: 32
+  speedBonus: -0.18
+  effectResistanceBonus: 0
+  weaponEffect: 5
+  effectChance: 0.14
+  effectMagnitude: 0.22
+  buyPrice: 18500
+  sellPrice: 9250
+  effectType: 0
+  effectAmount: 0
+  effectDuration: 0

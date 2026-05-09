@@ -1,0 +1,179 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a6709750690afa43852532a65b6ac05, type: 3}
+  m_Name: Assasin
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterClassConfig
+  className: ASSASSIN
+  classIcon: {fileID: 21300000, guid: ff8dd1e337ab4407885bebe394fc2ae2, type: 3}
+  description: 'High attack speed and high critical damage. Legend level-up passive:
+    Critical hits recover 5% of missing HP and gold rewards are 25% higher.'
+  initialMaxHP: 11
+  initialAttack: 1.2
+  initialArmor: 0
+  initialArmorPenetration: 0.55
+  initialSpeed: 2.3
+  initialCritChance: 0.1
+  initialCritDamage: 2.1
+  initialDoubleAttackRate: 0.06
+  initialDodgeRate: 0.06
+  initialAccuracy: 0.97
+  initialEffectResistance: 0.02
+  exclusiveSkill:
+    skillId: CLASS_ASSASSIN_SHADOW_CUT
+    skillName: Shadow Cut
+    description: Class skill. A fast cut that can bleed the target.
+    rarity: 1
+    icon: {fileID: 21300000, guid: ff8dd1e337ab4407885bebe394fc2ae2, type: 3}
+    effectType: 3
+    statusEffect: 4
+    triggerChance: 0.05
+    cooldown: 9
+    castDuration: 0.75
+    powerMultiplier: 1.05
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 3.5
+    statusMagnitude: 2.4
+  levelUpOptions:
+  - statType: 1
+    amount: 1.1
+    weight: 11
+    rarity: 0
+    specialId: 
+    displayName: Ferocity
+    description: Increase base attack by 1.1.
+  - statType: 0
+    amount: 1
+    weight: 8
+    rarity: 0
+    specialId: 
+    displayName: Vitality
+    description: Increase base max HP by 1.
+  - statType: 2
+    amount: 1
+    weight: 6
+    rarity: 1
+    specialId: 
+    displayName: Iron Guard
+    description: Increase base defense by 1.
+  - statType: 4
+    amount: 0.04
+    weight: 8
+    rarity: 0
+    specialId: 
+    displayName: Swiftness
+    description: Increase base speed by 0.04.
+  - statType: 5
+    amount: 0.02
+    weight: 8
+    rarity: 0
+    specialId: 
+    displayName: Critical Eye
+    description: Increase critical chance by 2%.
+  - statType: 6
+    amount: 0.04
+    weight: 6
+    rarity: 1
+    specialId: 
+    displayName: Executioner
+    description: Increase critical damage by 4%.
+  - statType: 7
+    amount: 0.06
+    weight: 5
+    rarity: 1
+    specialId: 
+    displayName: Twin Assault
+    description: Increase double attack chance by 6%.
+  - statType: 1
+    amount: 2.2
+    weight: 2
+    rarity: 1
+    specialId: 
+    displayName: Ferocity
+    description: Increase base attack by 2.2.
+  - statType: 0
+    amount: 3
+    weight: 1
+    rarity: 2
+    specialId: 
+    displayName: Vitality
+    description: Increase base max HP by 3.
+  - statType: 4
+    amount: 0.06
+    weight: 2
+    rarity: 1
+    specialId: 
+    displayName: Swiftness
+    description: Increase base speed by 0.06.
+  - statType: 5
+    amount: 0.04
+    weight: 2
+    rarity: 1
+    specialId: 
+    displayName: Critical Eye
+    description: Increase critical chance by 4%.
+  - statType: 6
+    amount: 0.08
+    weight: 2
+    rarity: 1
+    specialId: 
+    displayName: Executioner
+    description: Increase critical damage by 8%.
+  - statType: 8
+    amount: 0.03
+    weight: 10
+    rarity: 0
+    specialId: 
+    displayName: Shadowstep
+    description: Increase dodge chance by 3%.
+  - statType: 3
+    amount: 0.07
+    weight: 14
+    rarity: 0
+    specialId: 
+    displayName: Sunder
+    description: Increase armor penetration by 0.07.
+  - statType: 3
+    amount: 0.14
+    weight: 2
+    rarity: 1
+    specialId: 
+    displayName: Sunder
+    description: Increase armor penetration by 0.14.
+  - statType: 1
+    amount: 0
+    weight: 2.2
+    rarity: 1
+    specialId: ASSASSIN_SHADOW_LOOT
+    displayName: Shadow Loot
+    description: 'Rare trait: Gain 20% more gold from enemy rewards.'
+  - statType: 1
+    amount: 0
+    weight: 1.05
+    rarity: 2
+    specialId: ASSASSIN_FATAL_PRECISION
+    displayName: Fatal Precision
+    description: 'Epic trait: Gain +1 Armor Penetration and critical hits deal 25%
+      more damage to enemies below 35% HP.'
+  skillTreeConfig:
+  - statType: 4
+    amount: 0.06
+    weight: 12
+  - statType: 5
+    amount: 0.4
+    weight: 12
+  - statType: 3
+    amount: 0.2
+    weight: 8
+  - statType: 1
+    amount: 1
+    weight: 8

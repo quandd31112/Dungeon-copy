@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: LV52-Flamewhip Demonling
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Flamewhip Demonling
+  enemyImage: {fileID: -2014771838305702419, guid: b107f14aee698473aac494ef3d660835, type: 3}
+  isBoss: 0
+  level: 52
+  hp: 335.7
+  atk: 67.85
+  armor: 3.02
+  armorPenetration: 2.44
+  speed: 2.72
+  critChance: 0.1061
+  critDamage: 1.78
+  doubleAttackRate: 0.0623
+  dodgeRate: 0.0525
+  accuracy: 0.9506
+  effectResistance: 0.0853
+  onHitEffect: 2
+  effectChance: 0.16
+  effectDuration: 3
+  exclusiveSkill:
+    skillId: ENEMY_FLAMEWHIP_DEMONLING_SOUL_SKILL
+    skillName: Ember Brand
+    description: Soul skill from Flamewhip Demonling. Balanced around steady automatic combat triggers.
+    rarity: 2
+    icon: {fileID: 21300000, guid: 65c14cc4c97b5430eaca568f4a472d13, type: 3}
+    effectType: 3
+    statusEffect: 2
+    triggerChance: 0.0434
+    cooldown: 11.62
+    castDuration: 0.928
+    powerMultiplier: 1.139
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 4.54
+    statusMagnitude: 3.5
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 117
+  minGoldReward: 62
+  maxGoldReward: 108
+  lootTable:
+  - item: {fileID: 11400000, guid: e767cff85e0565ee8720db7d1b57d6bb, type: 2}
+    dropChance: 0.02
+  - item: {fileID: 11400000, guid: 07468b1b4cd302ede9074bd2bd2c977d, type: 2}
+    dropChance: 0.02
+  - item: {fileID: 11400000, guid: 88b34cb6524414797afc6b5fb82e45f6, type: 2}
+    dropChance: 0.02
+  soul:
+    soulDisplayName: Flamewhip Demonling Soul
+    soulDescription: A small soul from Flamewhip Demonling, granting stats inspired
+      by this foe.
+    soulImage: {fileID: 0}
+    soulRarity: 2
+    unlockChanceOverride: 0.0736
+    hpBonus: 4.03
+    attackBonus: 3.73
+    armorBonus: 0.21
+    armorPenetrationBonus: 0.17
+    speedBonus: 0.07
+    effectResistanceBonus: 0.026
+    weaponEffect: 3
+    effectChance: 0.08
+    effectMagnitude: 6.16

@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: LV20-Shrimp Twinblade
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Shrimp Twinblade
+  enemyImage: {fileID: 8102358098348255977, guid: a88f8fdc563724c46aaa1812f23b47a3, type: 3}
+  isBoss: 0
+  level: 20
+  hp: 84.6
+  atk: 14.83
+  armor: 1
+  armorPenetration: 0.93
+  speed: 2.58
+  critChance: 0.0842
+  critDamage: 1.78
+  doubleAttackRate: 0.0827
+  dodgeRate: 0.0702
+  accuracy: 0.9007
+  effectResistance: 0.0497
+  onHitEffect: 4
+  effectChance: 0.1
+  effectDuration: 3
+  exclusiveSkill:
+    skillId: ENEMY_SHRIMP_TWINBLADE_SOUL_SKILL
+    skillName: Rending Cut
+    description: Soul skill from Shrimp Twinblade. Balanced around steady automatic combat triggers.
+    rarity: 1
+    icon: {fileID: 21300000, guid: 24a396748c5cc49a69bcc82649c55621, type: 3}
+    effectType: 3
+    statusEffect: 4
+    triggerChance: 0.0376
+    cooldown: 9.7
+    castDuration: 0.8
+    powerMultiplier: 1.0212
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 3.1
+    statusMagnitude: 2.2
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 47
+  minGoldReward: 24
+  maxGoldReward: 44
+  lootTable:
+  - item: {fileID: 11400000, guid: be6fe674e53068f9ef90152b131c65f7, type: 2}
+    dropChance: 0.04
+  - item: {fileID: 11400000, guid: db8116821fec318aeea2a3f84d91f4ab, type: 2}
+    dropChance: 0.04
+  - item: {fileID: 11400000, guid: 104295c0ad7f8ed7938a26adfa7b4295, type: 2}
+    dropChance: 0.04
+  - item: {fileID: 11400000, guid: fc619495e0b76d60e9b2e190644d440e, type: 2}
+    dropChance: 0.04
+  - item: {fileID: 11400000, guid: c801aa9905bac8cd665a0977ab3f0804, type: 2}
+    dropChance: 0.04
+  soul:
+    soulDisplayName: Shrimp Twinblade Soul
+    soulDescription: A small soul from Shrimp Twinblade, granting stats inspired
+      by this foe.
+    soulImage: {fileID: 0}
+    soulRarity: 1
+    unlockChanceOverride: 0.096
+    hpBonus: 1.02
+    attackBonus: 0.82
+    armorBonus: 0.07
+    armorPenetrationBonus: 0.07
+    speedBonus: 0.06
+    effectResistanceBonus: 0.015
+    weaponEffect: 8
+    effectChance: 0.05
+    effectMagnitude: 3.6

@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 867df0b3b4f394f0d87c94f6cb28c02b, type: 3}
+  m_Name: Snowball Basket
+  m_EditorClassIdentifier: Assembly-CSharp::ItemConfig
+  itemName: Snowball Basket
+  itemIcon: {fileID: 4374167599843911626, guid: dcb495328383c460e9b74d2766df324c, type: 3}
+  slot: 5
+  category: 0
+  rarity: 2
+  setId: 
+  setDisplayName: 
+  setPieceCount: 0
+  setBonusDescription: 
+  setBonusRequiredPieces: 0
+  setBonusHp: 0
+  setBonusAttack: 0
+  setBonusArmor: 0
+  setBonusArmorPenetration: 0
+  setBonusSpeed: 0
+  setBonusEffectResistance: 0
+  hpBonus: 89.55
+  attackBonus: 0
+  armorBonus: 5.36
+  armorPenetrationBonus: 1.17
+  speedBonus: 0
+  effectResistanceBonus: 0.054
+  weaponEffect: 0
+  effectChance: 0
+  effectMagnitude: 0
+  buyPrice: 400
+  sellPrice: 200
+  effectType: 0
+  effectAmount: 0
+  effectDuration: 0

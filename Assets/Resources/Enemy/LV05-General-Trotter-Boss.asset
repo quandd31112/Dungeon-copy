@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: LV05-General Trotter (Boss)
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: General Trotter (Boss)
+  enemyImage: {fileID: -8449781685919961665, guid: 229a4adb7e2ab4f349cd2ee12ec86a8b, type: 3}
+  isBoss: 1
+  level: 5
+  hp: 155
+  atk: 5.3
+  armor: 1
+  armorPenetration: 0.26
+  speed: 1.67
+  critChance: 0.0489
+  critDamage: 1.66
+  doubleAttackRate: 0.0408
+  dodgeRate: 0.0344
+  accuracy: 0.8773
+  effectResistance: 0.0931
+  onHitEffect: 1
+  effectChance: 0.14
+  effectDuration: 3
+  exclusiveSkill:
+    skillId: BOSS_GENERAL_TROTTER_BOSS_SOUL_SKILL
+    skillName: Iron Parade
+    description: Soul skill from General Trotter (Boss). Balanced around steady automatic combat triggers.
+    rarity: 2
+    icon: {fileID: 21300000, guid: c6b02fe89925f4e30bf1ada78f836d4b, type: 3}
+    effectType: 3
+    statusEffect: 1
+    triggerChance: 0.0409
+    cooldown: 10.8
+    castDuration: 0.86
+    powerMultiplier: 1.0764
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 1.3338
+    statusMagnitude: 0
+  bossId: GENERAL_TROTTER
+  bossArchetype: 1
+  bossTheme: Spreadsheet story boss
+  bossPassiveName: General Trotter Spark
+  bossPassiveDescription: A signature boss rhythm tuned from the spreadsheet progression.
+  bossSkills:
+  - skillName: Shieldy Rush
+    description: Charges forward with a bossy little stun.
+    cooldown: 7.5
+    triggerChance: 1
+  - skillName: Bossy Double Chop
+    description: Two quick chops with a bleed rider.
+    cooldown: 9
+    triggerChance: 0.85
+  firstClearGoldBonus: 190
+  firstClearRewardItems:
+  - {fileID: 11400000, guid: d878cefcdb454f0c8c4d6510126f96a7, type: 2}
+  - {fileID: 11400000, guid: 711466a496670528c7b630a23ea0a449, type: 2}
+  - {fileID: 11400000, guid: 0e62cfb29da34c90898aeeb29f0f346c, type: 2}
+  - {fileID: 11400000, guid: f56897d141344adf99dd70689d2d0a5b, type: 2}
+  - {fileID: 11400000, guid: 8a4025abdc3c9e7832bee1972553865d, type: 2}
+  firstClearUnlockText: First clear reward unlocked.
+  echoName: Echo of General Trotter
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 56
+  minGoldReward: 13
+  maxGoldReward: 42
+  lootTable:
+  - item: {fileID: 11400000, guid: d878cefcdb454f0c8c4d6510126f96a7, type: 2}
+    dropChance: 0.08
+  - item: {fileID: 11400000, guid: 711466a496670528c7b630a23ea0a449, type: 2}
+    dropChance: 0.08
+  - item: {fileID: 11400000, guid: 0e62cfb29da34c90898aeeb29f0f346c, type: 2}
+    dropChance: 0.08
+  - item: {fileID: 11400000, guid: f56897d141344adf99dd70689d2d0a5b, type: 2}
+    dropChance: 0.08
+  - item: {fileID: 11400000, guid: 8a4025abdc3c9e7832bee1972553865d, type: 2}
+    dropChance: 0.09
+  soul:
+    soulDisplayName: General Trotter (Boss) Soul
+    soulDescription: A small soul from General Trotter (Boss), granting stats inspired
+      by this foe.
+    soulImage: {fileID: 0}
+    soulRarity: 2
+    unlockChanceOverride: 0.12
+    hpBonus: 2.79
+    attackBonus: 0.424
+    armorBonus: 0.1
+    armorPenetrationBonus: 0.026
+    speedBonus: 0.067
+    effectResistanceBonus: 0.042
+    weaponEffect: 1
+    effectChance: 0.098
+    effectMagnitude: 1.5

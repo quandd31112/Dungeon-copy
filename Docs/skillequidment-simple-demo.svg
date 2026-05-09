@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860">
+  <defs>
+    <style>
+      .bg { fill: #11151b; }
+      .root { fill: #1e2837; stroke: #74d6ff; stroke-width: 4; }
+      .panel { fill: #2b3747; stroke: #536477; stroke-width: 2; }
+      .button { fill: #43546e; stroke: #ffd166; stroke-width: 3; }
+      .slot { fill: #303d50; stroke: #a9c6e8; stroke-width: 3; }
+      .imageBox { fill: #182838; stroke: #b8a6ff; stroke-width: 3; }
+      .textBox { fill: #17202c; stroke: #78cfff; stroke-width: 2; }
+      .title { fill: #eef4fb; font-family: Arial, Helvetica, sans-serif; font-size: 32px; font-weight: 700; }
+      .label { fill: #eef4fb; font-family: Arial, Helvetica, sans-serif; font-size: 22px; font-weight: 700; }
+      .field { fill: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 18px; font-weight: 700; }
+      .small { fill: #c9d3df; font-family: Arial, Helvetica, sans-serif; font-size: 17px; }
+      .tiny { fill: #aeb9c5; font-family: Arial, Helvetica, sans-serif; font-size: 14px; }
+      .hint { fill: #ffd166; font-family: Arial, Helvetica, sans-serif; font-size: 18px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="1400" height="860"/>
+  <text class="title" x="54" y="58">Simple Skill Equipment Panel</text>
+  <text class="small" x="54" y="90">This panel only shows the 3 active skill slots and selected skill detail.</text>
+
+  <rect class="root" x="86" y="136" width="1080" height="640" rx="18"/>
+  <text class="title" x="126" y="190">skillequidment</text>
+  <text class="hint" x="350" y="190">Skill Panel Refs / Panel Object</text>
+
+  <rect class="button" x="950" y="160" width="150" height="48" rx="8"/>
+  <text class="field" x="994" y="191">Close</text>
+  <text class="tiny" x="952" y="224">Close Button</text>
+
+  <rect class="panel" x="126" y="254" width="974" height="236" rx="14"/>
+  <text class="label" x="160" y="300">3 Skill Buttons</text>
+
+  <rect class="slot" x="174" y="336" width="218" height="118" rx="14"/>
+  <text class="field" x="208" y="376">Class Skill Button</text>
+  <rect class="imageBox" x="246" y="394" width="72" height="44" rx="8"/>
+  <text class="tiny" x="250" y="422">Class Skill Image</text>
+  <text class="tiny" x="222" y="446">Class Skill Empty Text</text>
+
+  <rect class="slot" x="486" y="336" width="218" height="118" rx="14"/>
+  <text class="field" x="518" y="376">Gacha Skill Button</text>
+  <rect class="imageBox" x="558" y="394" width="72" height="44" rx="8"/>
+  <text class="tiny" x="560" y="422">Gacha Skill Image</text>
+  <text class="tiny" x="532" y="446">Gacha Skill Empty Text</text>
+
+  <rect class="slot" x="798" y="336" width="218" height="118" rx="14"/>
+  <text class="field" x="834" y="376">Soul Skill Button</text>
+  <rect class="imageBox" x="870" y="394" width="72" height="44" rx="8"/>
+  <text class="tiny" x="878" y="422">Soul Skill Image</text>
+  <text class="tiny" x="848" y="446">Soul Skill Empty Text</text>
+
+  <rect class="panel" x="126" y="540" width="974" height="160" rx="14"/>
+  <text class="label" x="160" y="584">Selected Skill Detail</text>
+  <rect class="textBox" x="160" y="610" width="900" height="34" rx="7"/>
+  <text class="field" x="184" y="633">Selected Skill Name Text</text>
+  <rect class="textBox" x="160" y="658" width="900" height="34" rx="7"/>
+  <text class="field" x="184" y="681">Selected Skill Description Text</text>
+
+  <rect class="panel" x="86" y="804" width="1080" height="34" rx="8"/>
+  <text class="tiny" x="108" y="826">Empty Text refs are TMP labels inside each slot. Code shows "Empty" only when that slot has no skill, otherwise it hides the label.</text>
+</svg>

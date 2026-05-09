@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: Endless - Void Aberration
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Void Aberration
+  enemyImage: {fileID: -963791335356448533, guid: bfd93562e392a4664844727392b69f36, type: 3}
+  isBoss: 0
+  level: 1
+  hp: 9.47
+  atk: 1.28
+  armor: 0.75
+  armorPenetration: 0.22
+  speed: 1.55
+  critChance: 0.05
+  critDamage: 1.35
+  doubleAttackRate: 0.02
+  dodgeRate: 0.0245
+  accuracy: 0.9
+  effectResistance: 0.077
+  onHitEffect: 3
+  effectChance: 0.055
+  effectDuration: 2
+  exclusiveSkill:
+    skillId: ENEMY_UNKNOWN_SOUL_SKILL
+    skillName: Venom Trace
+    description: Soul skill from Void Aberration. Balanced around steady automatic combat triggers.
+    rarity: 4
+    icon: {fileID: 21300000, guid: e93e1a7908238456c88b3edf4b32456e, type: 3}
+    effectType: 3
+    statusEffect: 3
+    triggerChance: 0.0222
+    cooldown: 17.6
+    castDuration: 1.06
+    powerMultiplier: 0.63
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 1.8
+    statusMagnitude: 2.8
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 0
+  minGoldReward: 8
+  maxGoldReward: 18
+  lootTable:
+  - item: {fileID: 11400000, guid: 88abf7581dcbde6bd76a2cfea64dcbe7, type: 2}
+    dropChance: 0.01
+  soul:
+    soulDisplayName: Void Aberration Soul
+    soulDescription: An unstable void soul that strengthens poison and evasive pressure.
+    soulImage: {fileID: 0}
+    soulRarity: 3
+    unlockChanceOverride: 0.047
+    hpBonus: 21
+    attackBonus: 10.9
+    armorBonus: 0.5
+    armorPenetrationBonus: 0.48
+    speedBonus: 0.08
+    effectResistanceBonus: 0.066
+    weaponEffect: 7
+    effectChance: 0.12
+    effectMagnitude: 8

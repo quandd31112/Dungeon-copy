@@ -1,0 +1,182 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a6709750690afa43852532a65b6ac05, type: 3}
+  m_Name: Warrior
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterClassConfig
+  className: WARRIOR
+  classIcon: {fileID: 21300000, guid: 4d897bec3db8e43e78177e1110c45373, type: 3}
+  description: 'High damage and high health. Legend level-up passive: Attacks have
+    a 6% chance to stun the enemy.
+
+'
+  initialMaxHP: 16
+  initialAttack: 2.4
+  initialArmor: 1.2
+  initialArmorPenetration: 0.3
+  initialSpeed: 1.2
+  initialCritChance: 0.06
+  initialCritDamage: 1.5
+  initialDoubleAttackRate: 0.03
+  initialDodgeRate: 0.03
+  initialAccuracy: 0.92
+  initialEffectResistance: 0.05
+  exclusiveSkill:
+    skillId: CLASS_WARRIOR_CLEAVE
+    skillName: Cleave
+    description: Class skill. A forceful strike with higher damage.
+    rarity: 1
+    icon: {fileID: 21300000, guid: 4d897bec3db8e43e78177e1110c45373, type: 3}
+    effectType: 0
+    statusEffect: 0
+    triggerChance: 0.055
+    cooldown: 8.5
+    castDuration: 0.85
+    powerMultiplier: 1.45
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 0
+    statusMagnitude: 0
+  levelUpOptions:
+  - statType: 1
+    amount: 1.2
+    weight: 14
+    rarity: 0
+    specialId: 
+    displayName: Ferocity
+    description: Increase base attack by 1.2.
+  - statType: 0
+    amount: 1
+    weight: 11
+    rarity: 0
+    specialId: 
+    displayName: Vitality
+    description: Increase base max HP by 1.
+  - statType: 2
+    amount: 1
+    weight: 9
+    rarity: 0
+    specialId: 
+    displayName: Iron Guard
+    description: Increase base defense by 1.
+  - statType: 4
+    amount: 0.03
+    weight: 5
+    rarity: 1
+    specialId: 
+    displayName: Swiftness
+    description: Increase base speed by 0.03.
+  - statType: 5
+    amount: 0.02
+    weight: 5
+    rarity: 1
+    specialId: 
+    displayName: Critical Eye
+    description: Increase critical chance by 2%.
+  - statType: 6
+    amount: 0.03
+    weight: 4
+    rarity: 1
+    specialId: 
+    displayName: Executioner
+    description: Increase critical damage by 3%.
+  - statType: 7
+    amount: 0.05
+    weight: 3
+    rarity: 1
+    specialId: 
+    displayName: Twin Assault
+    description: Increase double attack chance by 5%.
+  - statType: 1
+    amount: 2.5
+    weight: 3
+    rarity: 1
+    specialId: 
+    displayName: Ferocity
+    description: Increase base attack by 2.5.
+  - statType: 0
+    amount: 3
+    weight: 2
+    rarity: 1
+    specialId: 
+    displayName: Vitality
+    description: Increase base max HP by 3.
+  - statType: 4
+    amount: 0.05
+    weight: 2
+    rarity: 1
+    specialId: 
+    displayName: Swiftness
+    description: Increase base speed by 0.05.
+  - statType: 5
+    amount: 0.03
+    weight: 2
+    rarity: 1
+    specialId: 
+    displayName: Critical Eye
+    description: Increase critical chance by 3%.
+  - statType: 6
+    amount: 0.06
+    weight: 1
+    rarity: 2
+    specialId: 
+    displayName: Executioner
+    description: Increase critical damage by 6%.
+  - statType: 8
+    amount: 0.03
+    weight: 11
+    rarity: 0
+    specialId: 
+    displayName: Shadowstep
+    description: Increase dodge chance by 3%.
+  - statType: 3
+    amount: 0.06
+    weight: 12
+    rarity: 0
+    specialId: 
+    displayName: Sunder
+    description: Increase armor penetration by 0.06.
+  - statType: 3
+    amount: 0.12
+    weight: 2
+    rarity: 1
+    specialId: 
+    displayName: Sunder
+    description: Increase armor penetration by 0.12.
+  - statType: 1
+    amount: 0
+    weight: 2.35
+    rarity: 1
+    specialId: WARRIOR_SPOILS_OF_WAR
+    displayName: Spoils of War
+    description: 'Rare trait: Gain 20% more gold and killing an enemy grants +2 ATK
+      for 8s.'
+  - statType: 1
+    amount: 0
+    weight: 1.15
+    rarity: 2
+    specialId: WARRIOR_BREAKER
+    displayName: Breaker
+    description: 'Epic trait: Gain +0.75 Armor Penetration and deal 15% more damage
+      to armored enemies.'
+  skillTreeConfig:
+  - statType: 1
+    amount: 1.5
+    weight: 12
+  - statType: 0
+    amount: 1.5
+    weight: 12
+  - statType: 2
+    amount: 0.5
+    weight: 8
+  - statType: 8
+    amount: 0.08
+    weight: 8

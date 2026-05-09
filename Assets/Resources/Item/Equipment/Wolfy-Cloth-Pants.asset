@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 867df0b3b4f394f0d87c94f6cb28c02b, type: 3}
+  m_Name: Wolfy Cloth Pants
+  m_EditorClassIdentifier: Assembly-CSharp::ItemConfig
+  itemName: Wolfy Cloth Pants
+  itemIcon: {fileID: 1151128381662414385, guid: d27825cc2555d4798a56a99cc6e31ebe, type: 3}
+  slot: 3
+  category: 0
+  rarity: 1
+  setId: SET_WOLFY_CLOTH
+  setDisplayName: Wolfy Cloth Set
+  setPieceCount: 3
+  setBonusDescription: 2pc +Speed; 3pc +Dodge and bleed flair.
+  setBonusRequiredPieces: 2
+  setBonusHp: 4.6
+  setBonusAttack: 0.49
+  setBonusArmor: 0.31
+  setBonusArmorPenetration: 0.09
+  setBonusSpeed: 0.04
+  setBonusEffectResistance: 0.023
+  hpBonus: 11.88
+  attackBonus: 0
+  armorBonus: 0.54
+  armorPenetrationBonus: 0
+  speedBonus: 0.05
+  effectResistanceBonus: 0.024
+  weaponEffect: 0
+  effectChance: 0
+  effectMagnitude: 0
+  buyPrice: 52
+  sellPrice: 26
+  effectType: 0
+  effectAmount: 0
+  effectDuration: 0

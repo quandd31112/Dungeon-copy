@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#f7f2e8"/>
+      <stop offset="1" stop-color="#e5d5b8"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto">
+      <path d="M0,0 L14,7 L0,14 Z" fill="#7a3c17"/>
+    </marker>
+    <style>
+      .title { font: 800 48px Arial, sans-serif; fill: #21150e; }
+      .subtitle { font: 600 21px Arial, sans-serif; fill: #5a3b28; }
+      .cardTitle { font: 800 25px Arial, sans-serif; fill: #22150e; }
+      .cardBody { font: 600 17px Arial, sans-serif; fill: #332015; }
+      .small { font: 600 15px Arial, sans-serif; fill: #513523; }
+      .num { font: 900 38px Arial, sans-serif; fill: #ffffff; text-anchor: middle; dominant-baseline: central; }
+      .flow { stroke: #7a3c17; stroke-width: 5; fill: none; marker-end: url(#arrow); }
+      .dashed { stroke-dasharray: 12 10; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="920" fill="url(#bg)"/>
+  <text x="70" y="78" class="title">ENDLESS DUNGEON PANEL MAP</text>
+  <text x="70" y="112" class="subtitle">total used by the mode: 7 panels. New/copy for Endless: 5 panels. Reused existing: 2 panels.</text>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="165" width="300" height="140" rx="18" fill="#e8bf67" stroke="#6d3b13" stroke-width="4"/>
+    <circle cx="105" cy="205" r="24" fill="#7a3c17"/>
+    <text x="105" y="205" class="num">0</text>
+    <text x="142" y="207" class="cardTitle">Main Menu</text>
+    <text x="100" y="246" class="cardBody">existing panel</text>
+    <text x="100" y="272" class="small">add ENDLESS DUNGEON button</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="470" y="165" width="330" height="140" rx="18" fill="#f2d88a" stroke="#6d3b13" stroke-width="4"/>
+    <circle cx="505" cy="205" r="24" fill="#315d2a"/>
+    <text x="505" y="205" class="num">1</text>
+    <text x="542" y="207" class="cardTitle">Endless Save Panel</text>
+    <text x="500" y="246" class="cardBody">new panel</text>
+    <text x="500" y="272" class="small">3 save slots, best floor, delete, back</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="900" y="165" width="330" height="140" rx="18" fill="#d9ecff" stroke="#2f4d6d" stroke-width="4"/>
+    <circle cx="935" cy="205" r="24" fill="#2f4d6d"/>
+    <text x="935" y="205" class="num">2</text>
+    <text x="972" y="207" class="cardTitle">Class Selection</text>
+    <text x="930" y="246" class="cardBody">reuse existing panel</text>
+    <text x="930" y="272" class="small">only used when starting empty slot</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="470" y="405" width="330" height="165" rx="18" fill="#f2d88a" stroke="#6d3b13" stroke-width="4"/>
+    <circle cx="505" cy="445" r="24" fill="#315d2a"/>
+    <text x="505" y="445" class="num">3</text>
+    <text x="542" y="447" class="cardTitle">Endless Run Panel</text>
+    <text x="500" y="486" class="cardBody">new main endless panel</text>
+    <text x="500" y="512" class="small">map nodes, floor, gold, notice</text>
+    <text x="500" y="538" class="small">build summary area inside this panel</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="105" y="640" width="300" height="145" rx="18" fill="#f2d88a" stroke="#6d3b13" stroke-width="4"/>
+    <circle cx="140" cy="680" r="24" fill="#315d2a"/>
+    <text x="140" y="680" class="num">4</text>
+    <text x="177" y="682" class="cardTitle">Left Slide Panel</text>
+    <text x="135" y="721" class="cardBody">new child panel</text>
+    <text x="135" y="747" class="small">info, exit, abandon run</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="470" y="640" width="330" height="145" rx="18" fill="#f2d88a" stroke="#6d3b13" stroke-width="4"/>
+    <circle cx="505" cy="680" r="24" fill="#315d2a"/>
+    <text x="505" y="680" class="num">5</text>
+    <text x="542" y="682" class="cardTitle">Endless Battle Panel</text>
+    <text x="500" y="721" class="cardBody">copy from story battle panel</text>
+    <text x="500" y="747" class="small">hide level/exp, keep battle visuals</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="860" y="640" width="300" height="145" rx="18" fill="#f2d88a" stroke="#6d3b13" stroke-width="4"/>
+    <circle cx="895" cy="680" r="24" fill="#315d2a"/>
+    <text x="895" y="680" class="num">6</text>
+    <text x="932" y="682" class="cardTitle">Endless Shop Panel</text>
+    <text x="890" y="721" class="cardBody">new child panel</text>
+    <text x="890" y="747" class="small">4 shop slots, wallet, notice</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="1240" y="640" width="300" height="145" rx="18" fill="#d9ecff" stroke="#2f4d6d" stroke-width="4"/>
+    <circle cx="1275" cy="680" r="24" fill="#2f4d6d"/>
+    <text x="1275" y="680" class="num">7</text>
+    <text x="1312" y="682" class="cardTitle">Choice Popup</text>
+    <text x="1270" y="721" class="cardBody">reuse story level-up panel</text>
+    <text x="1270" y="747" class="small">buff / skill / soul choices</text>
+  </g>
+
+  <path class="flow" d="M370 235 L470 235"/>
+  <path class="flow" d="M800 235 L900 235"/>
+  <path class="flow" d="M1065 305 C1065 370 760 370 700 405"/>
+  <path class="flow" d="M635 305 L635 405"/>
+  <path class="flow" d="M570 570 L280 640"/>
+  <path class="flow" d="M635 570 L635 640"/>
+  <path class="flow" d="M735 570 L980 640"/>
+  <path class="flow dashed" d="M800 485 C1120 480 1355 565 1390 640"/>
+
+  <rect x="70" y="835" width="1470" height="48" rx="12" fill="#fff7e3" stroke="#b57a35" stroke-width="3"/>
+  <text x="96" y="866" class="subtitle">Inspector note: node cards, red route lines, build text fields, battle clone, shop slots, and popup refs are all manual objects. Code only fills text/icon/state.</text>
+</svg>

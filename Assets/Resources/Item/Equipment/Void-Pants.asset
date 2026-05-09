@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 867df0b3b4f394f0d87c94f6cb28c02b, type: 3}
+  m_Name: Void Pants
+  m_EditorClassIdentifier: Assembly-CSharp::ItemConfig
+  itemName: Void Pants
+  itemIcon: {fileID: -5681076010511626540, guid: 489c7aaa16eb04bbf922a829cc66ca7d, type: 3}
+  slot: 3
+  category: 0
+  rarity: 4
+  setId: SET_VOID
+  setDisplayName: Void Set
+  setPieceCount: 8
+  setBonusDescription: 4pc +Attack, armor penetration, speed, and void resistance.
+  setBonusRequiredPieces: 4
+  setBonusHp: 120
+  setBonusAttack: 24
+  setBonusArmor: 8
+  setBonusArmorPenetration: 5
+  setBonusSpeed: 0.12
+  setBonusEffectResistance: 0.08
+  hpBonus: 780
+  attackBonus: 0
+  armorBonus: 34
+  armorPenetrationBonus: 0
+  speedBonus: 0.03
+  effectResistanceBonus: 0.11
+  weaponEffect: 0
+  effectChance: 0
+  effectMagnitude: 0
+  buyPrice: 6400
+  sellPrice: 3200
+  effectType: 0
+  effectAmount: 0
+  effectDuration: 0

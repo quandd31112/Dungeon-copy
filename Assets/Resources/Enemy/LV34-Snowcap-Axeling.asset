@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: LV34-Snowcap Axeling
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Snowcap Axeling
+  enemyImage: {fileID: -30749221642623036, guid: 326f96482e7c543fca213b4f76654097, type: 3}
+  isBoss: 0
+  level: 34
+  hp: 228
+  atk: 36.6
+  armor: 2.53
+  armorPenetration: 1.38
+  speed: 2.18
+  critChance: 0.0688
+  critDamage: 1.73
+  doubleAttackRate: 0.0541
+  dodgeRate: 0.0456
+  accuracy: 0.9225
+  effectResistance: 0.1053
+  onHitEffect: 1
+  effectChance: 0.12
+  effectDuration: 3
+  exclusiveSkill:
+    skillId: ENEMY_SNOWCAP_AXELING_SOUL_SKILL
+    skillName: Frost Lock
+    description: Soul skill from Snowcap Axeling. Balanced around steady automatic combat triggers.
+    rarity: 2
+    icon: {fileID: 21300000, guid: c6b02fe89925f4e30bf1ada78f836d4b, type: 3}
+    effectType: 3
+    statusEffect: 1
+    triggerChance: 0.0401
+    cooldown: 10.54
+    castDuration: 0.856
+    powerMultiplier: 1.0727
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 2.0515
+    statusMagnitude: 0
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 78
+  minGoldReward: 41
+  maxGoldReward: 72
+  lootTable:
+  - item: {fileID: 11400000, guid: c8fcf2051292b6abf91315556da452c5, type: 2}
+    dropChance: 0.04
+  - item: {fileID: 11400000, guid: d21ae93f3de999d55ee76589a408896b, type: 2}
+    dropChance: 0.04
+  - item: {fileID: 11400000, guid: 3e9073951e1e43505e8ca5d35c1fe08a, type: 2}
+    dropChance: 0.04
+  - item: {fileID: 11400000, guid: 63cdba6bb786ae9024db704f15c83ef6, type: 2}
+    dropChance: 0.04
+  soul:
+    soulDisplayName: Snowcap Axeling Soul
+    soulDescription: A small soul from Snowcap Axeling, granting stats inspired by
+      this foe.
+    soulImage: {fileID: 0}
+    soulRarity: 1
+    unlockChanceOverride: 0.0862
+    hpBonus: 2.74
+    attackBonus: 2.01
+    armorBonus: 0.18
+    armorPenetrationBonus: 0.1
+    speedBonus: 0.05
+    effectResistanceBonus: 0.032
+    weaponEffect: 1
+    effectChance: 0.06
+    effectMagnitude: 1.5

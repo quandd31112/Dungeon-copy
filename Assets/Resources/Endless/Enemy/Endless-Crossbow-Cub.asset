@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: Endless - Crossbow Cub
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Crossbow Cub
+  enemyImage: {fileID: 8389134475083476877, guid: 355e59cdec0a346e9a7fbe614579bf96, type: 3}
+  isBoss: 0
+  level: 1
+  hp: 5.01
+  atk: 0.65
+  armor: 0.07
+  armorPenetration: 0.06
+  speed: 1.13
+  critChance: 0.0319
+  critDamage: 1.27
+  doubleAttackRate: 0.0127
+  dodgeRate: 0.0125
+  accuracy: 0.882
+  effectResistance: 0.0127
+  onHitEffect: 4
+  effectChance: 0.042
+  effectDuration: 1.5
+  exclusiveSkill:
+    skillId: ENEMY_CROSSBOW_CUB_SOUL_SKILL
+    skillName: Rending Cut
+    description: Soul skill from Crossbow Cub. Balanced around steady automatic combat triggers.
+    rarity: 0
+    icon: {fileID: 21300000, guid: 24a396748c5cc49a69bcc82649c55621, type: 3}
+    effectType: 3
+    statusEffect: 4
+    triggerChance: 0.0159
+    cooldown: 12.98
+    castDuration: 0.75
+    powerMultiplier: 0.488
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 1.15
+    statusMagnitude: 0.356
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 0
+  minGoldReward: 4
+  maxGoldReward: 9
+  lootTable:
+  - item: {fileID: 11400000, guid: a8ba45c65c9c7cfbb9ef643f54958ce3, type: 2}
+    dropChance: 0.08
+  - item: {fileID: 11400000, guid: ac1bd08092484960df463e8c9c31c676, type: 2}
+    dropChance: 0.08
+  - item: {fileID: 11400000, guid: 664a7f7ff8de4818b1ce8f560639c710, type: 2}
+    dropChance: 0.08
+  - item: {fileID: 11400000, guid: 7347e73c127540abb10c11f6fcf1cd21, type: 2}
+    dropChance: 0.08
+  - item: {fileID: 11400000, guid: 4219ddcb1a794133bea3775f331785c0, type: 2}
+    dropChance: 0.08
+  soul:
+    soulDisplayName: Crossbow Cub Soul
+    soulDescription: A small soul from Crossbow Cub, granting stats inspired by this
+      foe.
+    soulImage: {fileID: 0}
+    soulRarity: 0
+    unlockChanceOverride: 0.1044
+    hpBonus: 0.45
+    attackBonus: 0.32
+    armorBonus: 0.03
+    armorPenetrationBonus: 0.03
+    speedBonus: 0.05
+    effectResistanceBonus: 0.011
+    weaponEffect: 8
+    effectChance: 0.05
+    effectMagnitude: 2.64

@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <style>
+      .title { font: 700 34px Arial, sans-serif; fill: #101010; }
+      .node { font: 700 25px Arial, sans-serif; fill: #050505; text-anchor: middle; }
+      .small { font: 700 17px Arial, sans-serif; fill: #050505; text-anchor: middle; }
+      .tiny { font: 600 14px Arial, sans-serif; fill: #151515; }
+      .white { fill: #ffffff; }
+      .panelText { font: 700 26px Arial, sans-serif; fill: #050505; text-anchor: middle; }
+      .popupTitle { font: 800 32px Arial, sans-serif; fill: #17110d; text-anchor: middle; }
+      .popupBody { font: 600 17px Arial, sans-serif; fill: #2b2119; text-anchor: middle; }
+      .optionTitle { font: 800 20px Arial, sans-serif; fill: #120d09; text-anchor: middle; }
+      .optionBody { font: 600 14px Arial, sans-serif; fill: #2b2119; text-anchor: middle; }
+    </style>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#ff2424"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#f4f4f4"/>
+  <rect x="8" y="8" width="1584" height="884" fill="#ffffff" stroke="#d8dde5" stroke-width="8"/>
+
+  <g stroke="#ff2424" stroke-width="15" fill="none" stroke-linecap="square">
+    <path d="M175 450 L380 160"/>
+    <path d="M175 450 L380 450"/>
+    <path d="M175 450 L380 740"/>
+
+    <path d="M520 160 L650 160"/>
+    <path d="M520 160 L650 450"/>
+    <path d="M520 450 L650 160"/>
+    <path d="M520 450 L650 450"/>
+    <path d="M520 450 L650 740"/>
+    <path d="M520 740 L650 450"/>
+    <path d="M520 740 L650 740"/>
+
+    <path d="M790 160 L920 160"/>
+    <path d="M790 160 L920 450"/>
+    <path d="M790 450 L920 160"/>
+    <path d="M790 450 L920 450"/>
+    <path d="M790 450 L920 740"/>
+    <path d="M790 740 L920 450"/>
+    <path d="M790 740 L920 740"/>
+
+    <path d="M1060 160 L1190 160"/>
+    <path d="M1060 160 L1190 450"/>
+    <path d="M1060 450 L1190 160"/>
+    <path d="M1060 450 L1190 450"/>
+    <path d="M1060 450 L1190 740"/>
+    <path d="M1060 740 L1190 450"/>
+    <path d="M1060 740 L1190 740"/>
+
+    <path d="M1330 160 L1510 450"/>
+    <path d="M1330 450 L1510 450"/>
+    <path d="M1330 740 L1510 450"/>
+  </g>
+
+  <rect x="10" y="362" width="172" height="176" fill="#6dc978"/>
+  <text x="96" y="466" class="title" text-anchor="middle">Start</text>
+
+  <g fill="#ff2424">
+    <rect x="300" y="40" width="180" height="176"/>
+    <rect x="300" y="362" width="180" height="176"/>
+    <rect x="300" y="684" width="180" height="176"/>
+    <rect x="570" y="40" width="180" height="176"/>
+    <rect x="570" y="362" width="180" height="176"/>
+    <rect x="570" y="684" width="180" height="176"/>
+    <rect x="840" y="40" width="180" height="176"/>
+    <rect x="840" y="362" width="180" height="176"/>
+    <rect x="840" y="684" width="180" height="176"/>
+    <rect x="1110" y="40" width="180" height="176"/>
+    <rect x="1110" y="362" width="180" height="176"/>
+    <rect x="1110" y="684" width="180" height="176"/>
+    <rect x="1410" y="360" width="180" height="180"/>
+  </g>
+
+  <g>
+    <text x="390" y="80" class="node">random</text>
+    <text x="390" y="122" class="small">(enemy, shop,</text>
+    <text x="390" y="162" class="small">buff, skill,</text>
+    <text x="390" y="198" class="small">heal, soul)</text>
+
+    <text x="390" y="402" class="node">random</text>
+    <text x="390" y="444" class="small">(enemy, shop,</text>
+    <text x="390" y="484" class="small">buff, skill,</text>
+    <text x="390" y="520" class="small">heal, soul)</text>
+
+    <text x="390" y="724" class="node">random</text>
+    <text x="390" y="766" class="small">(enemy, shop,</text>
+    <text x="390" y="806" class="small">buff, skill,</text>
+    <text x="390" y="842" class="small">heal, soul)</text>
+
+    <text x="660" y="80" class="node">random</text>
+    <text x="660" y="122" class="small">(enemy, shop,</text>
+    <text x="660" y="162" class="small">buff, skill,</text>
+    <text x="660" y="198" class="small">heal, soul)</text>
+
+    <text x="660" y="402" class="node">random</text>
+    <text x="660" y="444" class="small">(enemy, shop,</text>
+    <text x="660" y="484" class="small">buff, skill,</text>
+    <text x="660" y="520" class="small">heal, soul)</text>
+
+    <text x="660" y="724" class="node">random</text>
+    <text x="660" y="766" class="small">(enemy, shop,</text>
+    <text x="660" y="806" class="small">buff, skill,</text>
+    <text x="660" y="842" class="small">heal, soul)</text>
+
+    <text x="930" y="80" class="node">random</text>
+    <text x="930" y="122" class="small">(enemy, shop,</text>
+    <text x="930" y="162" class="small">buff, skill,</text>
+    <text x="930" y="198" class="small">heal, soul)</text>
+
+    <text x="930" y="402" class="node">random</text>
+    <text x="930" y="444" class="small">(enemy, shop,</text>
+    <text x="930" y="484" class="small">buff, skill,</text>
+    <text x="930" y="520" class="small">heal, soul)</text>
+
+    <text x="930" y="724" class="node">random</text>
+    <text x="930" y="766" class="small">(enemy, shop,</text>
+    <text x="930" y="806" class="small">buff, skill,</text>
+    <text x="930" y="842" class="small">heal, soul)</text>
+
+    <text x="1200" y="80" class="node">random</text>
+    <text x="1200" y="122" class="small">(enemy, shop,</text>
+    <text x="1200" y="162" class="small">buff, skill,</text>
+    <text x="1200" y="198" class="small">heal, soul)</text>
+
+    <text x="1200" y="402" class="node">random</text>
+    <text x="1200" y="444" class="small">(enemy, shop,</text>
+    <text x="1200" y="484" class="small">buff, skill,</text>
+    <text x="1200" y="520" class="small">heal, soul)</text>
+
+    <text x="1200" y="724" class="node">random</text>
+    <text x="1200" y="766" class="small">(enemy, shop,</text>
+    <text x="1200" y="806" class="small">buff, skill,</text>
+    <text x="1200" y="842" class="small">heal, soul)</text>
+
+    <text x="1500" y="438" class="title" text-anchor="middle">BOSS</text>
+    <text x="1500" y="488" class="title" text-anchor="middle">floor 1</text>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="10" y="10" width="230" height="90" fill="#ff2424"/>
+    <text x="125" y="47" class="panelText">button opens</text>
+    <text x="125" y="78" class="panelText">slide panel</text>
+
+    <rect x="10" y="10" width="230" height="430" fill="#6dc978"/>
+    <text x="125" y="47" class="panelText">slide panel</text>
+    <text x="125" y="78" class="panelText">opened</text>
+    <rect x="45" y="118" width="150" height="110" fill="#61d5d7"/>
+    <text x="120" y="180" font="600 20px Arial, sans-serif" text-anchor="middle">INFO</text>
+    <rect x="45" y="258" width="150" height="110" fill="#61d5d7"/>
+    <text x="120" y="320" font="600 20px Arial, sans-serif" text-anchor="middle">EXIT</text>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="522" y="238" width="560" height="360" rx="18" fill="#e8c377" stroke="#6d3b13" stroke-width="5"/>
+    <text x="802" y="288" class="popupTitle">REWARD PANEL</text>
+    <text x="802" y="318" class="popupBody">reuse story level-up panel, replace the 3 options only</text>
+    <rect x="560" y="360" width="145" height="170" rx="10" fill="#b7f0b5" stroke="#77501d" stroke-width="3"/>
+    <rect x="730" y="360" width="145" height="170" rx="10" fill="#b7d8ff" stroke="#77501d" stroke-width="3"/>
+    <rect x="900" y="360" width="145" height="170" rx="10" fill="#ead0ff" stroke="#77501d" stroke-width="3"/>
+    <text x="632" y="405" class="optionTitle">BUFF</text>
+    <text x="632" y="442" class="optionBody">sharp edge</text>
+    <text x="632" y="468" class="optionBody">+8% attack</text>
+    <text x="802" y="405" class="optionTitle">SKILL</text>
+    <text x="802" y="442" class="optionBody">frost bite</text>
+    <text x="802" y="468" class="optionBody">slow enemy</text>
+    <text x="972" y="405" class="optionTitle">SOUL</text>
+    <text x="972" y="442" class="optionBody">ice wolf</text>
+    <text x="972" y="468" class="optionBody">gain soul skill</text>
+  </g>
+</svg>

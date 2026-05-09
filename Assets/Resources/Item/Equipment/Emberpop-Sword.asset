@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 867df0b3b4f394f0d87c94f6cb28c02b, type: 3}
+  m_Name: Emberpop Sword
+  m_EditorClassIdentifier: Assembly-CSharp::ItemConfig
+  itemName: Emberpop Sword
+  itemIcon: {fileID: -4532843634400156841, guid: ece0ed7fddab64ac396188e567d68d48, type: 3}
+  slot: 0
+  category: 0
+  rarity: 3
+  setId: SET_EMBERHUG
+  setDisplayName: Emberhug Set
+  setPieceCount: 4
+  setBonusDescription: 2pc +Attack; 4pc +Speed and effect resistance.
+  setBonusRequiredPieces: 2
+  setBonusHp: 14.38
+  setBonusAttack: 1.53
+  setBonusArmor: 0.97
+  setBonusArmorPenetration: 0.29
+  setBonusSpeed: 0.13
+  setBonusEffectResistance: 0.039
+  hpBonus: 0
+  attackBonus: 91.84
+  armorBonus: 0
+  armorPenetrationBonus: 8.87
+  speedBonus: 0
+  effectResistanceBonus: 0
+  weaponEffect: 3
+  effectChance: 0.16
+  effectMagnitude: 6
+  buyPrice: 4479
+  sellPrice: 2239
+  effectType: 0
+  effectAmount: 0
+  effectDuration: 0

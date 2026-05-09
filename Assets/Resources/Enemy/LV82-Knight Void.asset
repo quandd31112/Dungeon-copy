@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: LV82-Void Knight
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Void Knight
+  enemyImage: {fileID: -6946007662723423348, guid: bb3fb1c3129a54bed8780919fb4ee3a4, type: 3}
+  isBoss: 0
+  level: 82
+  hp: 1520
+  atk: 165
+  armor: 9.8
+  armorPenetration: 5.9
+  speed: 2.35
+  critChance: 0.12
+  critDamage: 1.88
+  doubleAttackRate: 0.082
+  dodgeRate: 0.058
+  accuracy: 0.986
+  effectResistance: 0.2
+  onHitEffect: 4
+  effectChance: 0.24
+  effectDuration: 4
+  exclusiveSkill:
+    skillId: ENEMY_KNIGHT_VOID_SOUL_SKILL
+    skillName: Rending Cut
+    description: Soul skill from Void Knight. Balanced around steady automatic combat triggers.
+    rarity: 3
+    icon: {fileID: 21300000, guid: e93e1a7908238456c88b3edf4b32456e, type: 3}
+    effectType: 3
+    statusEffect: 4
+    triggerChance: 0.0488
+    cooldown: 13.42
+    castDuration: 1.048
+    powerMultiplier: 1.2494
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 5.8
+    statusMagnitude: 5
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 187
+  minGoldReward: 103
+  maxGoldReward: 178
+  lootTable:
+  - item: {fileID: 11400000, guid: 88abf7581dcbde6bd76a2cfea64dcbe7, type: 2}
+    dropChance: 0.01
+  - item: {fileID: 11400000, guid: f97971d2ae8d46d281967f22436b8413, type: 2}
+    dropChance: 0.01
+  - item: {fileID: 11400000, guid: a9dff35a08454afdb6048df77f7bfd1b, type: 2}
+    dropChance: 0.01
+  - item: {fileID: 11400000, guid: 8dfdbe2801054701b90f5e7ab1c3ac64, type: 2}
+    dropChance: 0.01
+  - item: {fileID: 11400000, guid: 6109c9fc39ae49eb865866b2273e0e16, type: 2}
+    dropChance: 0.01
+  - item: {fileID: 11400000, guid: 7c98c4a41db14fa08e38463a4b3c81f8, type: 2}
+    dropChance: 0.01
+  - item: {fileID: 11400000, guid: 2a65d9985c93491a8f003e2265f1d426, type: 2}
+    dropChance: 0.01
+  - item: {fileID: 11400000, guid: dfaac2ec8c514c079cd36223036a1d5a, type: 2}
+    dropChance: 0.01
+  soul:
+    soulDisplayName: Void Knight Soul
+    soulDescription: A defensive void soul carrying knightly armor and bleed pressure.
+    soulImage: {fileID: 0}
+    soulRarity: 3
+    unlockChanceOverride: 0.05
+    hpBonus: 18
+    attackBonus: 9.1
+    armorBonus: 0.69
+    armorPenetrationBonus: 0.41
+    speedBonus: 0.06
+    effectResistanceBonus: 0.06
+    weaponEffect: 8
+    effectChance: 0.11
+    effectMagnitude: 7.5

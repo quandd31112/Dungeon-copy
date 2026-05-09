@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 867df0b3b4f394f0d87c94f6cb28c02b, type: 3}
+  m_Name: Lavaheart Greatsword
+  m_EditorClassIdentifier: Assembly-CSharp::ItemConfig
+  itemName: Lavaheart Greatsword
+  itemIcon: {fileID: -3552605976528013178, guid: 45df7075d7d534c949189d2df6507621, type: 3}
+  slot: 0
+  category: 0
+  rarity: 4
+  setId: 
+  setDisplayName: 
+  setPieceCount: 0
+  setBonusDescription: 
+  setBonusRequiredPieces: 0
+  setBonusHp: 0
+  setBonusAttack: 0
+  setBonusArmor: 0
+  setBonusArmorPenetration: 0
+  setBonusSpeed: 0
+  setBonusEffectResistance: 0
+  hpBonus: 0
+  attackBonus: 268.51
+  armorBonus: 0
+  armorPenetrationBonus: 23.38
+  speedBonus: -0.18
+  effectResistanceBonus: 0
+  weaponEffect: 3
+  effectChance: 0.22
+  effectMagnitude: 10
+  buyPrice: 14789
+  sellPrice: 7394
+  effectType: 0
+  effectAmount: 0
+  effectDuration: 0

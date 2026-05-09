@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: Endless - Twinmace Blue Frog
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Twinmace Blue Frog
+  enemyImage: {fileID: 4164744761163438241, guid: 5077132d3a6b14009bd3cc11316e9057, type: 3}
+  isBoss: 0
+  level: 1
+  hp: 5.3
+  atk: 0.7
+  armor: 0.12
+  armorPenetration: 0.07
+  speed: 1.01
+  critChance: 0.0226
+  critDamage: 1.28
+  doubleAttackRate: 0.0132
+  dodgeRate: 0.013
+  accuracy: 0.8883
+  effectResistance: 0.0143
+  onHitEffect: 3
+  effectChance: 0.0546
+  effectDuration: 1.5
+  exclusiveSkill:
+    skillId: ENEMY_TWINMACE_BLUE_FROG_SOUL_SKILL
+    skillName: Toxic Bubble
+    description: Soul skill from Twinmace Blue Frog. Balanced around steady automatic combat triggers.
+    rarity: 1
+    icon: {fileID: 21300000, guid: d38fe3004b06c4eae916f8d99a7a5b6f, type: 3}
+    effectType: 3
+    statusEffect: 3
+    triggerChance: 0.0163
+    cooldown: 13.22
+    castDuration: 0.77
+    powerMultiplier: 0.496
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 1.23
+    statusMagnitude: 0.584
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 0
+  minGoldReward: 5
+  maxGoldReward: 11
+  lootTable:
+  - item: {fileID: 11400000, guid: 18916d245c3aa3374d9aebefc4b89587, type: 2}
+    dropChance: 0.08
+  - item: {fileID: 11400000, guid: a14165c32b7e66e00540e599feda81df, type: 2}
+    dropChance: 0.08
+  soul:
+    soulDisplayName: Twinmace Blue Frog Soul
+    soulDescription: A small soul from Twinmace Blue Frog, granting stats inspired
+      by this foe.
+    soulImage: {fileID: 0}
+    soulRarity: 1
+    unlockChanceOverride: 0.1016
+    hpBonus: 0.8
+    attackBonus: 0.51
+    armorBonus: 0.06
+    armorPenetrationBonus: 0.03
+    speedBonus: 0.05
+    effectResistanceBonus: 0.012
+    weaponEffect: 7
+    effectChance: 0.065
+    effectMagnitude: 2.96

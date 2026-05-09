@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: LV36-Snowball Tossling
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Snowball Tossling
+  enemyImage: {fileID: 5272401415994956661, guid: b272add0d64b84ecd8fa732ffcbbd648, type: 3}
+  isBoss: 0
+  level: 36
+  hp: 198.2
+  atk: 37.71
+  armor: 1.95
+  armorPenetration: 1.55
+  speed: 2.52
+  critChance: 0.0951
+  critDamage: 1.74
+  doubleAttackRate: 0.055
+  dodgeRate: 0.0463
+  accuracy: 0.9257
+  effectResistance: 0.1075
+  onHitEffect: 1
+  effectChance: 0.12
+  effectDuration: 3
+  exclusiveSkill:
+    skillId: ENEMY_SNOWBALL_TOSSLING_SOUL_SKILL
+    skillName: Frost Lock
+    description: Soul skill from Snowball Tossling. Balanced around steady automatic combat triggers.
+    rarity: 2
+    icon: {fileID: 21300000, guid: c6b02fe89925f4e30bf1ada78f836d4b, type: 3}
+    effectType: 3
+    statusEffect: 1
+    triggerChance: 0.0405
+    cooldown: 10.66
+    castDuration: 0.864
+    powerMultiplier: 1.0801
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 2.101
+    statusMagnitude: 0
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 82
+  minGoldReward: 43
+  maxGoldReward: 76
+  lootTable:
+  - item: {fileID: 11400000, guid: c8fcf2051292b6abf91315556da452c5, type: 2}
+    dropChance: 0.04
+  - item: {fileID: 11400000, guid: 3e9073951e1e43505e8ca5d35c1fe08a, type: 2}
+    dropChance: 0.04
+  - item: {fileID: 11400000, guid: 63cdba6bb786ae9024db704f15c83ef6, type: 2}
+    dropChance: 0.04
+  - item: {fileID: 11400000, guid: bc9c57f3100b474798362b3e7dbcb7d9, type: 2}
+    dropChance: 0.04
+  soul:
+    soulDisplayName: Snowball Tossling Soul
+    soulDescription: A small soul from Snowball Tossling, granting stats inspired
+      by this foe.
+    soulImage: {fileID: 0}
+    soulRarity: 1
+    unlockChanceOverride: 0.0848
+    hpBonus: 2.38
+    attackBonus: 2.07
+    armorBonus: 0.14
+    armorPenetrationBonus: 0.11
+    speedBonus: 0.06
+    effectResistanceBonus: 0.032
+    weaponEffect: 1
+    effectChance: 0.06
+    effectMagnitude: 1.5

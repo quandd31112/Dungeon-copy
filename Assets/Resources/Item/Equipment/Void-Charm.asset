@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 867df0b3b4f394f0d87c94f6cb28c02b, type: 3}
+  m_Name: Void Charm
+  m_EditorClassIdentifier: Assembly-CSharp::ItemConfig
+  itemName: Void Charm
+  itemIcon: {fileID: -6413932447198817279, guid: 83ea590b0cd244dfdb3accb68ffce78b, type: 3}
+  slot: 5
+  category: 0
+  rarity: 4
+  setId: SET_VOID
+  setDisplayName: Void Set
+  setPieceCount: 8
+  setBonusDescription: 4pc +Attack, armor penetration, speed, and void resistance.
+  setBonusRequiredPieces: 4
+  setBonusHp: 120
+  setBonusAttack: 24
+  setBonusArmor: 8
+  setBonusArmorPenetration: 5
+  setBonusSpeed: 0.12
+  setBonusEffectResistance: 0.08
+  hpBonus: 450
+  attackBonus: 0
+  armorBonus: 18
+  armorPenetrationBonus: 7
+  speedBonus: 0.06
+  effectResistanceBonus: 0.22
+  weaponEffect: 0
+  effectChance: 0
+  effectMagnitude: 0
+  buyPrice: 7200
+  sellPrice: 3600
+  effectType: 0
+  effectAmount: 0
+  effectDuration: 0

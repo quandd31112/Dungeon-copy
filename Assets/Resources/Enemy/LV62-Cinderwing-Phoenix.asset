@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: LV62-Cinderwing Phoenix
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Cinderwing Phoenix
+  enemyImage: {fileID: 1192843865154028290, guid: 287f890ba76e245fe942ff477f07123b, type: 3}
+  isBoss: 0
+  level: 62
+  hp: 436.9
+  atk: 91.01
+  armor: 3.75
+  armorPenetration: 3.06
+  speed: 2.85
+  critChance: 0.1129
+  critDamage: 1.8
+  doubleAttackRate: 0.0669
+  dodgeRate: 0.0563
+  accuracy: 0.9662
+  effectResistance: 0.0964
+  onHitEffect: 2
+  effectChance: 0.18
+  effectDuration: 3
+  exclusiveSkill:
+    skillId: ENEMY_CINDERWING_PHOENIX_SOUL_SKILL
+    skillName: Cinder Rebirth
+    description: Soul skill from Cinderwing Phoenix. Balanced around steady automatic combat triggers.
+    rarity: 3
+    icon: {fileID: 21300000, guid: 03292b1b6bbe04bf3959d7e8b114946c, type: 3}
+    effectType: 5
+    statusEffect: 9
+    triggerChance: 0.0452
+    cooldown: 15.22
+    castDuration: 0.968
+    powerMultiplier: 0.08
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 5
+    statusMagnitude: 5
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 139
+  minGoldReward: 74
+  maxGoldReward: 128
+  lootTable:
+  - item: {fileID: 11400000, guid: 7f7c5aa225445f1f33aed645e68af6c7, type: 2}
+    dropChance: 0.02
+  - item: {fileID: 11400000, guid: 4a2ec9bc2025bb2ee409f17df23489dd, type: 2}
+    dropChance: 0.02
+  soul:
+    soulDisplayName: Cinderwing Phoenix Soul
+    soulDescription: A small soul from Cinderwing Phoenix, granting stats inspired
+      by this foe.
+    soulImage: {fileID: 0}
+    soulRarity: 2
+    unlockChanceOverride: 0.0666
+    hpBonus: 5.24
+    attackBonus: 5.01
+    armorBonus: 0.26
+    armorPenetrationBonus: 0.21
+    speedBonus: 0.07
+    effectResistanceBonus: 0.029
+    weaponEffect: 3
+    effectChance: 0.09
+    effectMagnitude: 6.96

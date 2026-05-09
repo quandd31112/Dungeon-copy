@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: LV90-Void Titan
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Void Titan
+  enemyImage: {fileID: 9108365968018652678, guid: c58b54107316b4d7494131858e7ae8fc, type: 3}
+  isBoss: 0
+  level: 90
+  hp: 3150
+  atk: 235
+  armor: 12.4
+  armorPenetration: 7.4
+  speed: 2.05
+  critChance: 0.13
+  critDamage: 1.95
+  doubleAttackRate: 0.086
+  dodgeRate: 0.052
+  accuracy: 0.99
+  effectResistance: 0.25
+  onHitEffect: 1
+  effectChance: 0.2
+  effectDuration: 1.8
+  exclusiveSkill:
+    skillId: ENEMY_TITAN_VOID_SOUL_SKILL
+    skillName: Staggering Blow
+    description: Soul skill from Void Titan. Balanced around steady automatic combat triggers.
+    rarity: 4
+    icon: {fileID: 21300000, guid: e93e1a7908238456c88b3edf4b32456e, type: 3}
+    effectType: 3
+    statusEffect: 1
+    triggerChance: 0.0502
+    cooldown: 13.9
+    castDuration: 1.08
+    powerMultiplier: 1.2788
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 3.19
+    statusMagnitude: 0
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 210
+  minGoldReward: 120
+  maxGoldReward: 210
+  lootTable:
+  - item: {fileID: 11400000, guid: 88abf7581dcbde6bd76a2cfea64dcbe7, type: 2}
+    dropChance: 0.01
+  - item: {fileID: 11400000, guid: 24915e3bc7e3639d66c6c97a92cfee91, type: 2}
+    dropChance: 0.01
+  soul:
+    soulDisplayName: Void Titan Soul
+    soulDescription: A heavy void soul for massive HP, armor, and brief stuns.
+    soulImage: {fileID: 0}
+    soulRarity: 3
+    unlockChanceOverride: 0.044
+    hpBonus: 38
+    attackBonus: 13
+    armorBonus: 0.87
+    armorPenetrationBonus: 0.52
+    speedBonus: 0.05
+    effectResistanceBonus: 0.075
+    weaponEffect: 1
+    effectChance: 0.1
+    effectMagnitude: 1.8

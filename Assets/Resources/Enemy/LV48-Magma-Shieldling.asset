@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: LV48-Magma Shieldling
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Magma Shieldling
+  enemyImage: {fileID: -8712778243190278716, guid: bbfde8562275a4f18845c43480148bf1, type: 3}
+  isBoss: 0
+  level: 48
+  hp: 447.7
+  atk: 44.38
+  armor: 5.44
+  armorPenetration: 1.53
+  speed: 2.09
+  critChance: 0.0783
+  critDamage: 1.77
+  doubleAttackRate: 0.0605
+  dodgeRate: 0.051
+  accuracy: 0.9444
+  effectResistance: 0.0808
+  onHitEffect: 2
+  effectChance: 0.15
+  effectDuration: 3
+  exclusiveSkill:
+    skillId: ENEMY_MAGMA_SHIELDLING_SOUL_SKILL
+    skillName: Ember Brand
+    description: Soul skill from Magma Shieldling. Balanced around steady automatic combat triggers.
+    rarity: 2
+    icon: {fileID: 21300000, guid: 65c14cc4c97b5430eaca568f4a472d13, type: 3}
+    effectType: 3
+    statusEffect: 2
+    triggerChance: 0.0426
+    cooldown: 11.38
+    castDuration: 0.912
+    powerMultiplier: 1.1242
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 4.36
+    statusMagnitude: 3.5
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 109
+  minGoldReward: 58
+  maxGoldReward: 100
+  lootTable:
+  - item: {fileID: 11400000, guid: e8b8f225b3972ee9478276509be93cb4, type: 2}
+    dropChance: 0.02
+  - item: {fileID: 11400000, guid: 9d132e56a5cde6271528275f5283a55b, type: 2}
+    dropChance: 0.02
+  soul:
+    soulDisplayName: Magma Shieldling Soul
+    soulDescription: A small soul from Magma Shieldling, granting stats inspired
+      by this foe.
+    soulImage: {fileID: 0}
+    soulRarity: 2
+    unlockChanceOverride: 0.0764
+    hpBonus: 5.37
+    attackBonus: 2.44
+    armorBonus: 0.38
+    armorPenetrationBonus: 0.11
+    speedBonus: 0.05
+    effectResistanceBonus: 0.024
+    weaponEffect: 3
+    effectChance: 0.075
+    effectMagnitude: 5.84

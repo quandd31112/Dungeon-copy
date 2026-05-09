@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="860" viewBox="0 0 1500 860">
+  <defs>
+    <style>
+      .bg { fill: #11151b; }
+      .battle { fill: #1d2635; stroke: #74d6ff; stroke-width: 4; }
+      .drawerL { fill: #28384d; stroke: #ffd166; stroke-width: 3; }
+      .drawerR { fill: #2d3d32; stroke: #ffd166; stroke-width: 3; }
+      .button { fill: #43546e; stroke: #f8d66d; stroke-width: 3; }
+      .hidden { fill: #28384d; opacity: 0.18; stroke: #8ea0b5; stroke-width: 2; stroke-dasharray: 8 8; }
+      .hiddenR { fill: #2d3d32; opacity: 0.18; stroke: #8ea0b5; stroke-width: 2; stroke-dasharray: 8 8; }
+      .title { fill: #eef4fb; font-family: Arial, Helvetica, sans-serif; font-size: 32px; font-weight: 700; }
+      .label { fill: #eef4fb; font-family: Arial, Helvetica, sans-serif; font-size: 22px; font-weight: 700; }
+      .field { fill: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 17px; font-weight: 700; }
+      .small { fill: #c9d3df; font-family: Arial, Helvetica, sans-serif; font-size: 17px; }
+      .tiny { fill: #aeb9c5; font-family: Arial, Helvetica, sans-serif; font-size: 14px; }
+      .hint { fill: #ffd166; font-family: Arial, Helvetica, sans-serif; font-size: 18px; font-weight: 700; }
+      .arrow { stroke: #ffd166; stroke-width: 4; fill: none; marker-end: url(#arrowHead); }
+    </style>
+    <marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#ffd166"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1500" height="860"/>
+  <text class="title" x="54" y="58">Battle Action Drawers</text>
+  <text class="small" x="54" y="90">Place each drawer panel at its OPEN position in the Inspector. Code moves it left/right when closed.</text>
+
+  <rect class="battle" x="110" y="150" width="1280" height="610" rx="18"/>
+  <text class="title" x="150" y="204">Battle Panel</text>
+  <text class="hint" x="150" y="236">Combat Panel Refs / Battle Action Drawers</text>
+
+  <rect class="hidden" x="-70" y="330" width="230" height="240" rx="14"/>
+  <rect class="drawerL" x="150" y="330" width="230" height="240" rx="14"/>
+  <text class="label" x="188" y="374">Left Panel</text>
+  <text class="tiny" x="176" y="406">Panel Rect</text>
+  <rect class="button" x="188" y="442" width="154" height="42" rx="8"/>
+  <text class="field" x="222" y="469">Buttons...</text>
+  <line class="arrow" x1="160" y1="590" x2="20" y2="590"/>
+  <text class="tiny" x="150" y="622">Closed position: slides to left</text>
+
+  <rect class="button" x="410" y="410" width="134" height="54" rx="9"/>
+  <text class="field" x="438" y="444">Toggle</text>
+  <text class="tiny" x="396" y="486">Left Toggle Button</text>
+
+  <rect class="hiddenR" x="1340" y="330" width="230" height="240" rx="14"/>
+  <rect class="drawerR" x="1120" y="330" width="230" height="240" rx="14"/>
+  <text class="label" x="1154" y="374">Right Panel</text>
+  <text class="tiny" x="1148" y="406">Panel Rect</text>
+  <rect class="button" x="1158" y="442" width="154" height="42" rx="8"/>
+  <text class="field" x="1192" y="469">Buttons...</text>
+  <line class="arrow" x1="1340" y1="590" x2="1480" y2="590"/>
+  <text class="tiny" x="1120" y="622">Closed position: slides to right</text>
+
+  <rect class="button" x="956" y="410" width="134" height="54" rx="9"/>
+  <text class="field" x="984" y="444">Toggle</text>
+  <text class="tiny" x="942" y="486">Right Toggle Button</text>
+
+  <rect class="drawerL" x="370" y="650" width="760" height="88" rx="10"/>
+  <text class="tiny" x="400" y="678">Manual setup: enable Use Manual Positions, then fill Open Anchored Position and Closed Anchored Position for each drawer.</text>
+  <text class="tiny" x="400" y="704">Example left: Open = (150, 0), Closed = (-120, 0). Example right: Open = (1120, 0), Closed = (1390, 0).</text>
+  <text class="tiny" x="400" y="730">If Use Manual Positions is off, code falls back to auto slide distance.</text>
+</svg>

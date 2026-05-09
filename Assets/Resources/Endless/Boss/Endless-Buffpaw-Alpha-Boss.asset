@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: Endless - Buffpaw Alpha (Boss)
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Buffpaw Alpha (Boss)
+  enemyImage: {fileID: 4349915267927364619, guid: eeb60e3a405784db48ac2920962e1b13, type: 3}
+  isBoss: 1
+  level: 1
+  hp: 12.58
+  atk: 1.18
+  armor: 0.18
+  armorPenetration: 0.1
+  speed: 0.92
+  critChance: 0.0235
+  critDamage: 1.27
+  doubleAttackRate: 0.0151
+  dodgeRate: 0.0127
+  accuracy: 0.88
+  effectResistance: 0.0444
+  onHitEffect: 4
+  effectChance: 0.08
+  effectDuration: 1.65
+  exclusiveSkill:
+    skillId: BOSS_BUFFPAW_ALPHA_BOSS_SOUL_SKILL
+    skillName: Alpha Howl
+    description: Soul skill from Buffpaw Alpha (Boss). Balanced around steady automatic combat triggers.
+    rarity: 2
+    icon: {fileID: 21300000, guid: 24a396748c5cc49a69bcc82649c55621, type: 3}
+    effectType: 3
+    statusEffect: 4
+    triggerChance: 0.0209
+    cooldown: 14.6
+    castDuration: 0.88
+    powerMultiplier: 0.602
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 1.32
+    statusMagnitude: 0.936
+  bossId: BUFFPAW_ALPHA
+  bossArchetype: 2
+  bossTheme: Spreadsheet story boss
+  bossPassiveName: Buffpaw Alpha Spark
+  bossPassiveDescription: A signature boss rhythm tuned from the spreadsheet progression.
+  bossSkills:
+  - skillName: Big Huffy Charge
+    description: A heavy charge that can cause bleeding.
+    cooldown: 11.5
+    triggerChance: 0.035
+  - skillName: Double Paw Swipe
+    description: Two fast swipes in a row.
+    cooldown: 10
+    triggerChance: 0.035
+  firstClearGoldBonus: 380
+  firstClearRewardItems:
+  - {fileID: 11400000, guid: cba700662f238bf2e59be04c0aaea1aa, type: 2}
+  - {fileID: 11400000, guid: 4219ddcb1a794133bea3775f331785c0, type: 2}
+  firstClearUnlockText: First clear reward unlocked.
+  echoName: Echo of Buffpaw Alpha
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 0
+  minGoldReward: 11
+  maxGoldReward: 26
+  lootTable:
+  - item: {fileID: 11400000, guid: cba700662f238bf2e59be04c0aaea1aa, type: 2}
+    dropChance: 0.08
+  - item: {fileID: 11400000, guid: 4219ddcb1a794133bea3775f331785c0, type: 2}
+    dropChance: 0.08
+  soul:
+    soulDisplayName: Buffpaw Alpha (Boss) Soul
+    soulDescription: A small soul from Buffpaw Alpha (Boss), granting stats inspired
+      by this foe.
+    soulImage: {fileID: 0}
+    soulRarity: 2
+    unlockChanceOverride: 0.12
+    hpBonus: 4.136
+    attackBonus: 1.073
+    armorBonus: 0.107
+    armorPenetrationBonus: 0.056
+    speedBonus: 0.077
+    effectResistanceBonus: 0.044
+    weaponEffect: 8
+    effectChance: 0.154
+    effectMagnitude: 2.8

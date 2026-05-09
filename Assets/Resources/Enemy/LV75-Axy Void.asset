@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: LV75-Void Axebearer
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Void Axebearer
+  enemyImage: {fileID: -4004772778501413904, guid: 6887107437f4d41d4899f3cfddb5938d, type: 3}
+  isBoss: 0
+  level: 75
+  hp: 1080
+  atk: 155
+  armor: 6
+  armorPenetration: 5.3
+  speed: 2.45
+  critChance: 0.125
+  critDamage: 1.88
+  doubleAttackRate: 0.078
+  dodgeRate: 0.06
+  accuracy: 0.982
+  effectResistance: 0.15
+  onHitEffect: 4
+  effectChance: 0.22
+  effectDuration: 4
+  exclusiveSkill:
+    skillId: ENEMY_AXY_VOID_SOUL_SKILL
+    skillName: Rending Cut
+    description: Soul skill from Void Axebearer. Balanced around steady automatic combat triggers.
+    rarity: 3
+    icon: {fileID: 21300000, guid: e93e1a7908238456c88b3edf4b32456e, type: 3}
+    effectType: 3
+    statusEffect: 4
+    triggerChance: 0.0475
+    cooldown: 13
+    castDuration: 1.02
+    powerMultiplier: 1.2236
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 5.575
+    statusMagnitude: 5
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 168
+  minGoldReward: 91
+  maxGoldReward: 158
+  lootTable:
+  - item: {fileID: 11400000, guid: 88abf7581dcbde6bd76a2cfea64dcbe7, type: 2}
+    dropChance: 0.01
+  - item: {fileID: 11400000, guid: 4e737a086d8641ef92d29ca884a0d9a5, type: 2}
+    dropChance: 0.01
+  soul:
+    soulDisplayName: Void Axebearer Soul
+    soulDescription: A brutal void soul that favors heavy strikes and bleeding wounds.
+    soulImage: {fileID: 0}
+    soulRarity: 3
+    unlockChanceOverride: 0.056
+    hpBonus: 13
+    attackBonus: 8.5
+    armorBonus: 0.42
+    armorPenetrationBonus: 0.37
+    speedBonus: 0.06
+    effectResistanceBonus: 0.045
+    weaponEffect: 8
+    effectChance: 0.11
+    effectMagnitude: 7

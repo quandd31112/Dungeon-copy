@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: Endless - Octo Pearl Queen (Boss)
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Octo Pearl Queen (Boss)
+  enemyImage: {fileID: -796155573255488767, guid: 1477b796d164145f5a4e9999441dedce, type: 3}
+  isBoss: 1
+  level: 1
+  hp: 15.28
+  atk: 1.43
+  armor: 0.68
+  armorPenetration: 0.21
+  speed: 0.92
+  critChance: 0.0297
+  critDamage: 1.31
+  doubleAttackRate: 0.0183
+  dodgeRate: 0.0154
+  accuracy: 0.88
+  effectResistance: 0.0544
+  onHitEffect: 5
+  effectChance: 0.08
+  effectDuration: 1.65
+  exclusiveSkill:
+    skillId: BOSS_OCTO_PEARL_QUEEN_BOSS_SOUL_SKILL
+    skillName: Pearl Tide
+    description: Soul skill from Octo Pearl Queen (Boss). Balanced around steady automatic combat triggers.
+    rarity: 3
+    icon: {fileID: 21300000, guid: c6b02fe89925f4e30bf1ada78f836d4b, type: 3}
+    effectType: 3
+    statusEffect: 1
+    triggerChance: 0.0227
+    cooldown: 15.8
+    castDuration: 0.96
+    powerMultiplier: 0.643
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 0.98
+    statusMagnitude: 0
+  bossId: OCTO_PEARL_QUEEN
+  bossArchetype: 4
+  bossTheme: Spreadsheet story boss
+  bossPassiveName: Octo Pearl Queen Spark
+  bossPassiveDescription: A signature boss rhythm tuned from the spreadsheet progression.
+  bossSkills:
+  - skillName: Ink Puff
+    description: Blinds the player for a short time.
+    cooldown: 11.5
+    triggerChance: 0.035
+  - skillName: Pearl Tide Crush
+    description: A strong single-target hit.
+    cooldown: 12.5
+    triggerChance: 0.035
+  - skillName: Tentacle Tangle
+    description: Two sweeping hits with bleed.
+    cooldown: 14
+    triggerChance: 0.035
+  firstClearGoldBonus: 1140
+  firstClearRewardItems:
+  - {fileID: 11400000, guid: 1578c81326543ee0ccec5e4f0360b5a3, type: 2}
+  - {fileID: 11400000, guid: c801aa9905bac8cd665a0977ab3f0804, type: 2}
+  firstClearUnlockText: First clear reward unlocked.
+  echoName: Echo of Octo Pearl Queen
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 0
+  minGoldReward: 12
+  maxGoldReward: 30
+  lootTable:
+  - item: {fileID: 11400000, guid: 1578c81326543ee0ccec5e4f0360b5a3, type: 2}
+    dropChance: 0.04
+  - item: {fileID: 11400000, guid: c801aa9905bac8cd665a0977ab3f0804, type: 2}
+    dropChance: 0.04
+  soul:
+    soulDisplayName: Octo Pearl Queen (Boss) Soul
+    soulDescription: A small soul from Octo Pearl Queen (Boss), granting stats inspired
+      by this foe.
+    soulImage: {fileID: 0}
+    soulRarity: 2
+    unlockChanceOverride: 0.12
+    hpBonus: 21.31
+    attackBonus: 2.989
+    armorBonus: 0.426
+    armorPenetrationBonus: 0.118
+    speedBonus: 0.077
+    effectResistanceBonus: 0.054
+    weaponEffect: 2
+    effectChance: 0.14
+    effectMagnitude: 1.5

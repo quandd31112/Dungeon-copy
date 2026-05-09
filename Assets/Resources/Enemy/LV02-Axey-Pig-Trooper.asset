@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: LV02-Axey Pig Trooper
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Axey Pig Trooper
+  enemyImage: {fileID: 8700758637642741979, guid: 0938a8a0e70644e58a7462146b9e045a, type: 3}
+  isBoss: 0
+  level: 2
+  hp: 22.3
+  atk: 2.74
+  armor: 0.37
+  armorPenetration: 0.19
+  speed: 1.83
+  critChance: 0.0469
+  critDamage: 1.65
+  doubleAttackRate: 0.0394
+  dodgeRate: 0.0333
+  accuracy: 0.8727
+  effectResistance: 0.0297
+  onHitEffect: 0
+  effectChance: 0
+  effectDuration: 0
+  exclusiveSkill:
+    skillId: ENEMY_AXEY_PIG_TROOPER_SOUL_SKILL
+    skillName: Focused Strike
+    description: Soul skill from Axey Pig Trooper. Balanced around steady automatic combat triggers.
+    rarity: 0
+    icon: {fileID: 21300000, guid: 65efcba40799e48108aa3975cbe8de60, type: 3}
+    effectType: 0
+    statusEffect: 0
+    triggerChance: 0.0344
+    cooldown: 8.62
+    castDuration: 0.728
+    powerMultiplier: 1.038
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 0
+    statusMagnitude: 0
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 12
+  minGoldReward: 2
+  maxGoldReward: 8
+  lootTable:
+  - item: {fileID: 11400000, guid: 4a894baa4a8a01d5ccbdc5832abb7f14, type: 2}
+    dropChance: 0.09
+  - item: {fileID: 11400000, guid: a5e77a92f7294198949ab2df2a008cec, type: 2}
+    dropChance: 0.09
+  - item: {fileID: 11400000, guid: 129cfb168a6d3a25b3509c4c2b21dda8, type: 2}
+    dropChance: 0.18
+  soul:
+    soulDisplayName: Axey Pig Trooper Soul
+    soulDescription: A small soul from Axey Pig Trooper, granting stats inspired
+      by this foe.
+    soulImage: {fileID: 0}
+    soulRarity: 0
+    unlockChanceOverride: 0.1086
+    hpBonus: 0.27
+    attackBonus: 0.15
+    armorBonus: 0.03
+    armorPenetrationBonus: 0.01
+    speedBonus: 0.05
+    effectResistanceBonus: 0.009
+    weaponEffect: 0
+    effectChance: 0
+    effectMagnitude: 0

@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89dfad1e0dfd41cf81193f0225615a4, type: 3}
+  m_Name: LV07-Ironpaw Pup
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  enemyName: Ironpaw Pup
+  enemyImage: {fileID: -1540426309290004842, guid: b2437dc7c024a4379a33c2e403b1bd6d, type: 3}
+  isBoss: 0
+  level: 7
+  hp: 30.6
+  atk: 4.78
+  armor: 0.43
+  armorPenetration: 0.39
+  speed: 2.4
+  critChance: 0.0753
+  critDamage: 1.75
+  doubleAttackRate: 0.0767
+  dodgeRate: 0.0652
+  accuracy: 0.8805
+  effectResistance: 0.0353
+  onHitEffect: 4
+  effectChance: 0.13
+  effectDuration: 3
+  exclusiveSkill:
+    skillId: ENEMY_IRONPAW_PUP_SOUL_SKILL
+    skillName: Rending Cut
+    description: Soul skill from Ironpaw Pup. Balanced around steady automatic combat triggers.
+    rarity: 0
+    icon: {fileID: 21300000, guid: 24a396748c5cc49a69bcc82649c55621, type: 3}
+    effectType: 3
+    statusEffect: 4
+    triggerChance: 0.0353
+    cooldown: 8.92
+    castDuration: 0.748
+    powerMultiplier: 0.9734
+    hitCount: 1
+    flatPower: 0
+    statusDuration: 2.515
+    statusMagnitude: 0.72
+  bossId: 
+  bossArchetype: 0
+  bossTheme: 
+  bossPassiveName: 
+  bossPassiveDescription: 
+  bossSkills: []
+  firstClearGoldBonus: 0
+  firstClearRewardItems: []
+  firstClearUnlockText: 
+  echoName: 
+  echoHpMultiplier: 0.6
+  echoAttackMultiplier: 0.7
+  echoArmorMultiplier: 0.65
+  echoPenMultiplier: 0.7
+  echoSpeedMultiplier: 0.9
+  echoExpMultiplier: 0.55
+  echoGoldMultiplier: 0.5
+  echoLootMultiplier: 0.35
+  echoSpawnChance: 0.35
+  expReward: 18
+  minGoldReward: 8
+  maxGoldReward: 18
+  lootTable:
+  - item: {fileID: 11400000, guid: d990cc8e491e406b98665318b2248adb, type: 2}
+    dropChance: 0.08
+  - item: {fileID: 11400000, guid: 1dbb1a767710552e625e721663bcda1f, type: 2}
+    dropChance: 0.08
+  - item: {fileID: 11400000, guid: 664a7f7ff8de4818b1ce8f560639c710, type: 2}
+    dropChance: 0.08
+  - item: {fileID: 11400000, guid: 7347e73c127540abb10c11f6fcf1cd21, type: 2}
+    dropChance: 0.08
+  - item: {fileID: 11400000, guid: 4219ddcb1a794133bea3775f331785c0, type: 2}
+    dropChance: 0.08
+  soul:
+    soulDisplayName: Ironpaw Pup Soul
+    soulDescription: A small soul from Ironpaw Pup, granting stats inspired by this
+      foe.
+    soulImage: {fileID: 0}
+    soulRarity: 0
+    unlockChanceOverride: 0.1051
+    hpBonus: 0.37
+    attackBonus: 0.26
+    armorBonus: 0.03
+    armorPenetrationBonus: 0.03
+    speedBonus: 0.06
+    effectResistanceBonus: 0.011
+    weaponEffect: 8
+    effectChance: 0.065
+    effectMagnitude: 2.56
