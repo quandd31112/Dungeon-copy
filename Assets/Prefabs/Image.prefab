@@ -65,8 +65,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 21300000, guid: e93e1a7908238456c88b3edf4b32456e, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -86,7 +86,7 @@ GameObject:
   - component: {fileID: 5151000738327977308}
   - component: {fileID: 2676071581073253148}
   m_Layer: 5
-  m_Name: StatusIconSlot
+  m_Name: Image
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -104,8 +104,8 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 5313988587893580853}
   - {fileID: 6029352853552196750}
+  - {fileID: 5313988587893580853}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -186,7 +186,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 649223268058989734, guid: 548305707af3f5f4abbb4412ce03e946, type: 3}
+  m_Sprite: {fileID: -6164305939730338093, guid: c154577cd007de04da3da46bfa83e425, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1

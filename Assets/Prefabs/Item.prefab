@@ -107,10 +107,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1295236315790128859}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 1, y: 0}
-  m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -18.3, y: 13.9}
-  m_SizeDelta: {x: 32.531097, y: 22.3144}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 39.017, y: -41.0414}
+  m_SizeDelta: {x: -58.034, y: -62.083}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4071719419715252739
 CanvasRenderer:
@@ -149,8 +149,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190335
-  m_fontColor: {r: 1, g: 0, b: 0, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -281,7 +281,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 623640928391556993, guid: 3af042254517244aaae5bdd587879d46, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -354,3 +354,4 @@ MonoBehaviour:
   scaleRootWhenSelected: 1
   selectedScale: 1.08
   setNativeSizeOnApply: 0
+  unreachableObject: {fileID: 4960891023926732990, guid: 0809950bc674f4596b0a880ccc7ebe91, type: 3}
